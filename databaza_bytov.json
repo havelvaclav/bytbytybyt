@@ -201,7 +201,7 @@
     "efektivna_cena": 550,
     "datum_str": "23.11.2026",
     "datum_iso": "2026-11-23",
-    "lokalita": "Pri Šajbách (Nové Mesto)",
+    "lokalita": "Pri Šajbách",
     "lat": 48.203431623676,
     "lng": 17.161763668431,
     "farba": "green",
@@ -878,7 +878,13 @@
     "lokalita": "PSČ: 930 41",
     "lat": 48.154892047,
     "lng": 17.120700574,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/197957919/novostavba-2-izbovy-tehlovy-byt-s-balkonom-v-rezidencnom-p.php"
+      }
+    ]
   },
   "bazos_197974254": {
     "id": "bazos_197974254",
@@ -905,7 +911,7 @@
     "efektivna_cena": 700,
     "datum_str": "27.11.2026",
     "datum_iso": "2026-11-27",
-    "lokalita": "PSČ: 841 05 (Karlova Ves)",
+    "lokalita": "PSČ: 841 05",
     "lat": 48.1550801,
     "lng": 17.0463776,
     "farba": "orange"
@@ -1043,6 +1049,36 @@
     "lokalita": "PSČ: 851 01 (Nové Mesto)",
     "lat": 48.1181093,
     "lng": 17.1069707,
+    "farba": "orange"
+  },
+  "bazos_198014247": {
+    "id": "bazos_198014247",
+    "zdroj": "Bazoš",
+    "titulok": "IZBA NA PRENÁJOM – BRATISLAVA",
+    "odkaz": "https://reality.bazos.sk/inzerat/198014247/izba-na-prenajom-bratislava.php",
+    "cena_povodna": "350 €",
+    "spolu_cena": "350 €",
+    "efektivna_cena": 350,
+    "datum_str": "29.11.2026",
+    "datum_iso": "2026-11-29",
+    "lokalita": "Bratislave",
+    "lat": 48.154892047,
+    "lng": 17.120700574,
+    "farba": "green"
+  },
+  "bazos_198011454": {
+    "id": "bazos_198011454",
+    "zdroj": "Bazoš",
+    "titulok": "RentHub | moderný 1,5i byt v novostavbe | Blumentál | Radlin",
+    "odkaz": "https://reality.bazos.sk/inzerat/198011454/renthub-moderny-15i-byt-v-novostavbe-blumental-radlin.php",
+    "cena_povodna": "670 €",
+    "spolu_cena": "670 €",
+    "efektivna_cena": 670,
+    "datum_str": "29.11.2026",
+    "datum_iso": "2026-11-29",
+    "lokalita": "PSČ: 811 07 (Petržalka)",
+    "lat": 48.1533318,
+    "lng": 17.1195813,
     "farba": "orange"
   }
 }
