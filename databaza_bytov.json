@@ -111,13 +111,7 @@
     "lokalita": "PSČ: 930 41 (Dúbravka)",
     "lat": 48.154892047,
     "lng": 17.120700574,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197694214/prenajom-2i-byt-s-loggiou-v-obci-hviezdoslavov.php"
-      }
-    ]
+    "farba": "orange"
   },
   "bazos_197785480": {
     "id": "bazos_197785480",
@@ -201,7 +195,7 @@
     "efektivna_cena": 550,
     "datum_str": "23.11.2026",
     "datum_iso": "2026-11-23",
-    "lokalita": "Pri Šajbách",
+    "lokalita": "Pri Šajbách (Nové Mesto)",
     "lat": 48.203431623676,
     "lng": 17.161763668431,
     "farba": "green",
@@ -267,7 +261,7 @@
     "efektivna_cena": 550,
     "datum_str": "23.11.2026",
     "datum_iso": "2026-11-23",
-    "lokalita": "PSČ: 831 06",
+    "lokalita": "PSČ: 831 06 (Ružinov)",
     "lat": 48.2114337,
     "lng": 17.1541005,
     "farba": "orange",
@@ -481,8 +475,8 @@
     "titulok": "Prenájum (Rent)",
     "odkaz": "https://reality.bazos.sk/inzerat/197877535/prenajum-rent.php",
     "cena_povodna": "260 €",
-    "spolu_cena": "320 €",
-    "efektivna_cena": 320,
+    "spolu_cena": "260 €",
+    "efektivna_cena": 260,
     "datum_str": "29.11.2026",
     "datum_iso": "2026-11-29",
     "lokalita": "PSČ: 831 06",
@@ -878,13 +872,7 @@
     "lokalita": "PSČ: 930 41",
     "lat": 48.154892047,
     "lng": 17.120700574,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197957919/novostavba-2-izbovy-tehlovy-byt-s-balkonom-v-rezidencnom-p.php"
-      }
-    ]
+    "farba": "orange"
   },
   "bazos_197974254": {
     "id": "bazos_197974254",
