@@ -111,7 +111,13 @@
     "lokalita": "PSČ: 930 41 (Dúbravka)",
     "lat": 48.154892047,
     "lng": 17.120700574,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/197694214/prenajom-2i-byt-s-loggiou-v-obci-hviezdoslavov.php"
+      }
+    ]
   },
   "bazos_197785480": {
     "id": "bazos_197785480",
@@ -142,198 +148,6 @@
     "lat": 48.1949026,
     "lng": 17.0334999,
     "farba": "orange"
-  },
-  "bazos_197821455": {
-    "id": "bazos_197821455",
-    "zdroj": "Bazoš",
-    "titulok": "GRAVITAS | Prenájom 2i bytu Račianska ulica, Bratislava",
-    "odkaz": "https://reality.bazos.sk/inzerat/197821455/gravitas-prenajom-2i-bytu-racianska-ulica-bratislava.php",
-    "cena_povodna": "650 €",
-    "spolu_cena": "650 €",
-    "efektivna_cena": 650,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "PSČ: 830 00",
-    "lat": 48.1896401,
-    "lng": 17.1228167,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197821455/gravitas-prenajom-2i-bytu-racianska-ulica-bratislava.php"
-      }
-    ]
-  },
-  "bazos_197821265": {
-    "id": "bazos_197821265",
-    "zdroj": "Bazoš",
-    "titulok": "NOVOSTAVBA- ZARIADENÝ 2 IZB.BYT S LOGGIOU - TOPOĽČIANSKA UL.",
-    "odkaz": "https://reality.bazos.sk/inzerat/197821265/novostavba-zariadeny-2-izbbyt-s-loggiou-topolcianska-ul.php",
-    "cena_povodna": "650 €",
-    "spolu_cena": "650 €",
-    "efektivna_cena": 650,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "LOGGIOU - TOPOĽČIANSKA",
-    "lat": 48.107547297878,
-    "lng": 17.109396252679,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197821265/novostavba-zariadeny-2-izbbyt-s-loggiou-topolcianska-ul.php"
-      }
-    ]
-  },
-  "bazos_197817556": {
-    "id": "bazos_197817556",
-    "zdroj": "Bazoš",
-    "titulok": "Na prenájom 1 izbový nezariadený byt, ulica Pri Šajbách, Bra",
-    "odkaz": "https://reality.bazos.sk/inzerat/197817556/na-prenajom-1-izbovy-nezariadeny-byt-ulica-pri-sajbach-bra.php",
-    "cena_povodna": "550 €",
-    "spolu_cena": "550 €",
-    "efektivna_cena": 550,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "Pri Šajbách (Nové Mesto)",
-    "lat": 48.203431623676,
-    "lng": 17.161763668431,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197817556/na-prenajom-1-izbovy-nezariadeny-byt-ulica-pri-sajbach-bra.php"
-      }
-    ]
-  },
-  "bazos_197817053": {
-    "id": "bazos_197817053",
-    "zdroj": "Bazoš",
-    "titulok": "MODERNÝ 2i byt, NOVOSTAVBA, PARKING, BALKÓN, Vlárska ulica,",
-    "odkaz": "https://reality.bazos.sk/inzerat/197817053/moderny-2i-byt-novostavba-parking-balkon-vlarska-ulica.php",
-    "cena_povodna": "640 €",
-    "spolu_cena": "640 €",
-    "efektivna_cena": 640,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "Vlárska (Petržalka)",
-    "lat": 48.118283215,
-    "lng": 17.11036176,
-    "farba": "green"
-  },
-  "bazos_197814610": {
-    "id": "bazos_197814610",
-    "zdroj": "Bazoš",
-    "titulok": "AXIS REAL | Zariadená garsónka s lodžiou, BA V. Petržalka, F",
-    "odkaz": "https://reality.bazos.sk/inzerat/197814610/axis-real-zariadena-garsonka-s-lodziou-ba-v-petrzalka-f.php",
-    "cena_povodna": "390 €",
-    "spolu_cena": "390 €",
-    "efektivna_cena": 390,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "PSČ: 851 01 (Petržalka)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange"
-  },
-  "bazos_197813299": {
-    "id": "bazos_197813299",
-    "zdroj": "Bazoš",
-    "titulok": "Moderný 1 izbový byt Korytnická ul.,Bratislava II.Podunajské",
-    "odkaz": "https://reality.bazos.sk/inzerat/197813299/moderny-1-izbovy-byt-korytnicka-ulbratislava-iipodunajske.php",
-    "cena_povodna": "520 €",
-    "spolu_cena": "520 €",
-    "efektivna_cena": 520,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "Jedľová (Vrakuňa)",
-    "lat": 48.141354249367,
-    "lng": 17.207780840141,
-    "farba": "green"
-  },
-  "bazos_197841565": {
-    "id": "bazos_197841565",
-    "zdroj": "Bazoš",
-    "titulok": "ÚPLNE NOVÝ, ZREKONŠTRUOVANÝ 1-IZBOVÝ BYT",
-    "odkaz": "https://reality.bazos.sk/inzerat/197841565/uplne-novy-zrekonstruovany-1-izbovy-byt.php",
-    "cena_povodna": "550 €",
-    "spolu_cena": "550 €",
-    "efektivna_cena": 550,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "PSČ: 831 06 (Ružinov)",
-    "lat": 48.2114337,
-    "lng": 17.1541005,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197841565/uplne-novy-zrekonstruovany-1-izbovy-byt.php"
-      }
-    ]
-  },
-  "bazos_197839744": {
-    "id": "bazos_197839744",
-    "zdroj": "Bazoš",
-    "titulok": "prenajmem 1 nepriechodnú izbu v Ružinove",
-    "odkaz": "https://reality.bazos.sk/inzerat/197839744/prenajmem-zene-nepriechodnu-izbu-v-ruzinove.php",
-    "cena_povodna": "250 €",
-    "spolu_cena": "250 €",
-    "efektivna_cena": 250,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "PSČ: 821 01 (Ružinov)",
-    "lat": 48.1536448,
-    "lng": 17.1566781,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197839744/prenajmem-zene-nepriechodnu-izbu-v-ruzinove.php"
-      }
-    ]
-  },
-  "bazos_197832304": {
-    "id": "bazos_197832304",
-    "zdroj": "Bazoš",
-    "titulok": "Realitná kancelária Realadr s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/197832304/realitna-kancelaria-realadr-sro.php",
-    "cena_povodna": "689 €",
-    "spolu_cena": "689 €",
-    "efektivna_cena": 689,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "PSČ: 851 01 (Petržalka)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197832304/realitna-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_197824704": {
-    "id": "bazos_197824704",
-    "zdroj": "Bazoš",
-    "titulok": "Svetlý 1-izb. byt v novostavbe na ul. Pri Hrubej lúke v Dúbr",
-    "odkaz": "https://reality.bazos.sk/inzerat/197824704/svetly-1-izb-byt-v-novostavbe-na-ul-pri-hrubej-luke-v-dubr.php",
-    "cena_povodna": "620 €",
-    "spolu_cena": "620 €",
-    "efektivna_cena": 620,
-    "datum_str": "23.11.2026",
-    "datum_iso": "2026-11-23",
-    "lokalita": "PSČ: 841 01 (Ružinov)",
-    "lat": 48.1845444,
-    "lng": 17.0151322,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197824704/svetly-1-izb-byt-v-novostavbe-na-ul-pri-hrubej-luke-v-dubr.php"
-      }
-    ]
   },
   "bazos_197842630": {
     "id": "bazos_197842630",
@@ -477,8 +291,8 @@
     "cena_povodna": "260 €",
     "spolu_cena": "260 €",
     "efektivna_cena": 260,
-    "datum_str": "29.11.2026",
-    "datum_iso": "2026-11-29",
+    "datum_str": "30.11.2026",
+    "datum_iso": "2026-11-30",
     "lokalita": "PSČ: 831 06",
     "lat": 48.2114337,
     "lng": 17.1541005,
@@ -513,8 +327,8 @@
     "cena_povodna": "55 €",
     "spolu_cena": null,
     "efektivna_cena": null,
-    "datum_str": "29.11.2026",
-    "datum_iso": "2026-11-29",
+    "datum_str": "30.11.2026",
+    "datum_iso": "2026-11-30",
     "lokalita": "Závodu 22 (Petržalka)",
     "lat": 48.118283215,
     "lng": 17.11036176,
@@ -696,8 +510,8 @@
     "cena_povodna": "620 €",
     "spolu_cena": "620 €",
     "efektivna_cena": 620,
-    "datum_str": "29.11.2026",
-    "datum_iso": "2026-11-29",
+    "datum_str": "30.11.2026",
+    "datum_iso": "2026-11-30",
     "lokalita": "PSČ: 831 02 (Nové Mesto)",
     "lat": 48.1754087,
     "lng": 17.1158206,
@@ -778,8 +592,8 @@
     "cena_povodna": "670 €",
     "spolu_cena": "670 €",
     "efektivna_cena": 670,
-    "datum_str": "29.11.2026",
-    "datum_iso": "2026-11-29",
+    "datum_str": "30.11.2026",
+    "datum_iso": "2026-11-30",
     "lokalita": "PSČ: 841 04 (Petržalka)",
     "lat": 48.1502245,
     "lng": 17.0621226,
@@ -822,8 +636,8 @@
     "cena_povodna": "550 €",
     "spolu_cena": "550 €",
     "efektivna_cena": 550,
-    "datum_str": "29.11.2026",
-    "datum_iso": "2026-11-29",
+    "datum_str": "30.11.2026",
+    "datum_iso": "2026-11-30",
     "lokalita": "PSČ: 821 09 (Ružinov)",
     "lat": 48.1398151,
     "lng": 17.1441354,
@@ -872,7 +686,13 @@
     "lokalita": "PSČ: 930 41",
     "lat": 48.154892047,
     "lng": 17.120700574,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/197957919/novostavba-2-izbovy-tehlovy-byt-s-balkonom-v-rezidencnom-p.php"
+      }
+    ]
   },
   "bazos_197974254": {
     "id": "bazos_197974254",
@@ -1068,5 +888,26 @@
     "lat": 48.1533318,
     "lng": 17.1195813,
     "farba": "orange"
+  },
+  "bazos_198041135": {
+    "id": "bazos_198041135",
+    "zdroj": "Bazoš",
+    "titulok": "Apartmán na prenájomna na Radiovej ulici v mestskej časti Br",
+    "odkaz": "https://reality.bazos.sk/inzerat/198041135/apartman-na-prenajomna-na-radiovej-ulici-v-mestskej-casti-br.php",
+    "cena_povodna": "675 €",
+    "spolu_cena": "675 €",
+    "efektivna_cena": 675,
+    "datum_str": "30.11.2026",
+    "datum_iso": "2026-11-30",
+    "lokalita": "PSČ: 821 04 (Trnávka)",
+    "lat": 48.1880333,
+    "lng": 17.1853566,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198041133/prizemny-apartman-na-prenajomna-na-radiovej-ulici-v-mestskej.php"
+      }
+    ]
   }
 }
