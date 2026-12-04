@@ -110,14 +110,14 @@
   "bazos_197933477": {
     "id": "bazos_197933477",
     "zdroj": "Bazoš",
-    "titulok": "Prenájom garsónky Trenčianska ul., OC Nivy Ružinov",
+    "titulok": "Rezervované. Prenájom garsónky Trenčianska ul.,OC Nivy",
     "odkaz": "https://reality.bazos.sk/inzerat/197933477/prenajom-garsonky-trencianska-ul-oc-nivy-ruzinov.php",
     "cena_povodna": "580 €",
     "spolu_cena": "580 €",
     "efektivna_cena": 580,
     "datum_str": "03.12.2026",
     "datum_iso": "2026-12-03",
-    "lokalita": "PSČ: 821 09 (Ružinov)",
+    "lokalita": "PSČ: 821 09 (Nivy)",
     "lat": 48.1398151,
     "lng": 17.1441354,
     "farba": "orange"
@@ -219,7 +219,7 @@
     "efektivna_cena": 650,
     "datum_str": "28.11.2026",
     "datum_iso": "2026-11-28",
-    "lokalita": "PSČ: 851 01",
+    "lokalita": "PSČ: 851 01 (Karlova Ves)",
     "lat": 48.1181093,
     "lng": 17.1069707,
     "farba": "orange",
@@ -289,11 +289,11 @@
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198041135/apartman-na-prenajomna-na-radiovej-ulici-v-mestskej-casti-br.php"
+        "odkaz": "https://reality.bazos.sk/inzerat/198041133/prizemny-apartman-na-prenajomna-na-radiovej-ulici-v-mestskej.php"
       },
       {
         "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198041133/prizemny-apartman-na-prenajomna-na-radiovej-ulici-v-mestskej.php"
+        "odkaz": "https://reality.bazos.sk/inzerat/198041135/apartman-na-prenajomna-na-radiovej-ulici-v-mestskej-casti-br.php"
       },
       {
         "zdroj": "Bazoš",
@@ -878,7 +878,13 @@
     "lokalita": "PSČ: 821 05",
     "lat": 48.144834,
     "lng": 17.1686815,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198131086/na-prenajom-prijemny-a-priestranny-3-izbovy-byt-s-rozlohou-6.php"
+      }
+    ]
   },
   "bazos_198130798": {
     "id": "bazos_198130798",
@@ -1063,7 +1069,7 @@
     "efektivna_cena": 500,
     "datum_str": "03.12.2026",
     "datum_iso": "2026-12-03",
-    "lokalita": "PSČ: 821 03",
+    "lokalita": "PSČ: 821 03 (Karlova Ves)",
     "lat": 48.1548806,
     "lng": 17.1672305,
     "farba": "orange"
@@ -1177,6 +1183,21 @@
     "lokalita": "PSČ: 841 05",
     "lat": 48.1550801,
     "lng": 17.0463776,
+    "farba": "orange"
+  },
+  "bazos_198195271": {
+    "id": "bazos_198195271",
+    "zdroj": "Bazoš",
+    "titulok": "izba na prenájom",
+    "odkaz": "https://reality.bazos.sk/inzerat/198195271/izba-na-prenajom.php",
+    "cena_povodna": "349 €",
+    "spolu_cena": "349 €",
+    "efektivna_cena": 349,
+    "datum_str": "04.12.2026",
+    "datum_iso": "2026-12-04",
+    "lokalita": "PSČ: 851 04 (Petržalka)",
+    "lat": 48.1273452,
+    "lng": 17.1278204,
     "farba": "orange"
   }
 }
