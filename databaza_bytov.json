@@ -100,8 +100,8 @@
     "cena_povodna": "670 €",
     "spolu_cena": "670 €",
     "efektivna_cena": 670,
-    "datum_str": "04.12.2026",
-    "datum_iso": "2026-12-04",
+    "datum_str": "05.12.2026",
+    "datum_iso": "2026-12-05",
     "lokalita": "PSČ: 841 04 (Ružinov)",
     "lat": 48.1502245,
     "lng": 17.0621226,
@@ -121,114 +121,6 @@
     "lat": 48.1398151,
     "lng": 17.1441354,
     "farba": "orange"
-  },
-  "bazos_197985664": {
-    "id": "bazos_197985664",
-    "zdroj": "Bazoš",
-    "titulok": "Prenájom bytu bez depozitu Bratislava staré mesto",
-    "odkaz": "https://reality.bazos.sk/inzerat/197985664/prenajom-bytu-bez-depozitu-bratislava-stare-mesto.php",
-    "cena_povodna": "650 €",
-    "spolu_cena": "650 €",
-    "efektivna_cena": 650,
-    "datum_str": "28.11.2026",
-    "datum_iso": "2026-11-28",
-    "lokalita": "PSČ: 811 06 (Staré Mesto)",
-    "lat": 48.1486616,
-    "lng": 17.108133,
-    "farba": "orange"
-  },
-  "bazos_197982536": {
-    "id": "bazos_197982536",
-    "zdroj": "Bazoš",
-    "titulok": "Garsónka s lodžiou a samostatnou toaletou, Vilová",
-    "odkaz": "https://reality.bazos.sk/inzerat/197982536/garsonka-s-lodziou-a-samostatnou-toaletou-vilova.php",
-    "cena_povodna": "500 €",
-    "spolu_cena": "500 €",
-    "efektivna_cena": 500,
-    "datum_str": "28.11.2026",
-    "datum_iso": "2026-11-28",
-    "lokalita": "PSČ: 851 01 (Bory)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197982536/garsonka-s-lodziou-a-samostatnou-toaletou-vilova.php"
-      }
-    ]
-  },
-  "bazos_198001838": {
-    "id": "bazos_198001838",
-    "zdroj": "Bazoš",
-    "titulok": "Ponúkam luxusný 2-izbový byt s balkónom",
-    "odkaz": "https://reality.bazos.sk/inzerat/198001838/ponukam-luxusny-2-izbovy-byt-s-balkonom.php",
-    "cena_povodna": "700 €",
-    "spolu_cena": "700 €",
-    "efektivna_cena": 700,
-    "datum_str": "28.11.2026",
-    "datum_iso": "2026-11-28",
-    "lokalita": "Košická",
-    "lat": 48.143070837772,
-    "lng": 17.130534006421,
-    "farba": "green"
-  },
-  "bazos_198001444": {
-    "id": "bazos_198001444",
-    "zdroj": "Bazoš",
-    "titulok": "Svetlý 1,5-izbový byt na Súmračnej (Ružinov) na prenájom",
-    "odkaz": "https://reality.bazos.sk/inzerat/198001444/svetly-15-izbovy-byt-na-sumracnej-ruzinov-na-prenajom.php",
-    "cena_povodna": "650 €",
-    "spolu_cena": "650 €",
-    "efektivna_cena": 650,
-    "datum_str": "28.11.2026",
-    "datum_iso": "2026-11-28",
-    "lokalita": "PSČ: 821 02 (Ružinov)",
-    "lat": 48.1582936,
-    "lng": 17.1633484,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198001444/svetly-15-izbovy-byt-na-sumracnej-ruzinov-na-prenajom.php"
-      }
-    ]
-  },
-  "bazos_198000437": {
-    "id": "bazos_198000437",
-    "zdroj": "Bazoš",
-    "titulok": "IZBA NA PRENÁJOM – BRATISLAVA",
-    "odkaz": "https://reality.bazos.sk/inzerat/198000437/izba-na-prenajom-bratislava.php",
-    "cena_povodna": "350 €",
-    "spolu_cena": "350 €",
-    "efektivna_cena": 350,
-    "datum_str": "28.11.2026",
-    "datum_iso": "2026-11-28",
-    "lokalita": "PSČ: 851 04",
-    "lat": 48.1273452,
-    "lng": 17.1278204,
-    "farba": "orange"
-  },
-  "bazos_197991970": {
-    "id": "bazos_197991970",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/197991970/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "650 €",
-    "spolu_cena": "650 €",
-    "efektivna_cena": 650,
-    "datum_str": "28.11.2026",
-    "datum_iso": "2026-11-28",
-    "lokalita": "PSČ: 851 01 (Karlova Ves)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197991970/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
   },
   "bazos_198014247": {
     "id": "bazos_198014247",
@@ -585,8 +477,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "04.12.2026",
-    "datum_iso": "2026-12-04",
+    "datum_str": "05.12.2026",
+    "datum_iso": "2026-12-05",
     "lokalita": "PSČ: 821 01",
     "lat": 48.1536448,
     "lng": 17.1566781,
@@ -642,8 +534,8 @@
     "cena_povodna": "620 €",
     "spolu_cena": "620 €",
     "efektivna_cena": 620,
-    "datum_str": "04.12.2026",
-    "datum_iso": "2026-12-04",
+    "datum_str": "05.12.2026",
+    "datum_iso": "2026-12-05",
     "lokalita": "PSČ: 811 09",
     "lat": 48.1433615,
     "lng": 17.1221656,
@@ -798,8 +690,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "04.12.2026",
-    "datum_iso": "2026-12-04",
+    "datum_str": "05.12.2026",
+    "datum_iso": "2026-12-05",
     "lokalita": "PSČ: 930 41 (Dúbravka)",
     "lat": 48.154892047,
     "lng": 17.120700574,
