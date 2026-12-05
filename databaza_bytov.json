@@ -100,8 +100,8 @@
     "cena_povodna": "670 €",
     "spolu_cena": "670 €",
     "efektivna_cena": 670,
-    "datum_str": "05.12.2026",
-    "datum_iso": "2026-12-05",
+    "datum_str": "06.12.2026",
+    "datum_iso": "2026-12-06",
     "lokalita": "PSČ: 841 04 (Ružinov)",
     "lat": 48.1502245,
     "lng": 17.0621226,
@@ -120,7 +120,13 @@
     "lokalita": "PSČ: 821 09 (Nivy)",
     "lat": 48.1398151,
     "lng": 17.1441354,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/197933477/prenajom-garsonky-trencianska-ul-oc-nivy-ruzinov.php"
+      }
+    ]
   },
   "bazos_198014247": {
     "id": "bazos_198014247",
@@ -477,8 +483,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "05.12.2026",
-    "datum_iso": "2026-12-05",
+    "datum_str": "06.12.2026",
+    "datum_iso": "2026-12-06",
     "lokalita": "PSČ: 821 01",
     "lat": 48.1536448,
     "lng": 17.1566781,
@@ -534,8 +540,8 @@
     "cena_povodna": "620 €",
     "spolu_cena": "620 €",
     "efektivna_cena": 620,
-    "datum_str": "05.12.2026",
-    "datum_iso": "2026-12-05",
+    "datum_str": "06.12.2026",
+    "datum_iso": "2026-12-06",
     "lokalita": "PSČ: 811 09",
     "lat": 48.1433615,
     "lng": 17.1221656,
@@ -690,8 +696,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "05.12.2026",
-    "datum_iso": "2026-12-05",
+    "datum_str": "06.12.2026",
+    "datum_iso": "2026-12-06",
     "lokalita": "PSČ: 930 41 (Dúbravka)",
     "lat": 48.154892047,
     "lng": 17.120700574,
@@ -967,7 +973,13 @@
     "lokalita": "LOGGIOU - TOPOĽČIANSKA",
     "lat": 48.107547297878,
     "lng": 17.109396252679,
-    "farba": "green"
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198160188/novostavba-zariadeny-2-izbbyt-s-loggiou-topolcianska-ul.php"
+      }
+    ]
   },
   "bazos_198158389": {
     "id": "bazos_198158389",
@@ -1141,9 +1153,9 @@
     "efektivna_cena": 649,
     "datum_str": "05.12.2026",
     "datum_iso": "2026-12-05",
-    "lokalita": "PODUNAJSKÁ",
-    "lat": 48.142011255873,
-    "lng": 17.197877395328,
+    "lokalita": "FLORIÁNSKA (Staré Mesto)",
+    "lat": 48.152411173406,
+    "lng": 17.118624443919,
     "farba": "green"
   },
   "bazos_198221734": {
@@ -1171,9 +1183,9 @@
     "efektivna_cena": 629,
     "datum_str": "05.12.2026",
     "datum_iso": "2026-12-05",
-    "lokalita": "PODUNAJSKÁ",
-    "lat": 48.142011255873,
-    "lng": 17.197877395328,
+    "lokalita": "FLORIÁNSKA (Staré Mesto)",
+    "lat": 48.152411173406,
+    "lng": 17.118624443919,
     "farba": "green"
   },
   "bazos_198219929": {
@@ -1194,7 +1206,56 @@
       {
         "zdroj": "Bazoš",
         "odkaz": "https://reality.bazos.sk/inzerat/198165219/kompletne-zariadeny-2-izbovy-byt-ul-bebravska.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198165219/kompletne-zariadeny-2-izbovy-byt-ul-bebravska.php"
       }
     ]
+  },
+  "bazos_198233883": {
+    "id": "bazos_198233883",
+    "zdroj": "Bazoš",
+    "titulok": "Garsónka s loggiou, klíma, prenájom, Blagoevova, Petržalka,",
+    "odkaz": "https://reality.bazos.sk/inzerat/198233883/garsonka-s-loggiou-klima-prenajom-blagoevova-petrzalka.php",
+    "cena_povodna": "520 €",
+    "spolu_cena": "520 €",
+    "efektivna_cena": 520,
+    "datum_str": "05.12.2026",
+    "datum_iso": "2026-12-05",
+    "lokalita": "Drobného (Petržalka)",
+    "lat": 48.118283215,
+    "lng": 17.11036176,
+    "farba": "green"
+  },
+  "bazos_198232612": {
+    "id": "bazos_198232612",
+    "zdroj": "Bazoš",
+    "titulok": "GARSÓNKA SO ZASKLENOU LOGGIOU - PEKNÁ CESTA - RAČA",
+    "odkaz": "https://reality.bazos.sk/inzerat/198232612/garsonka-so-zasklenou-loggiou-pekna-cesta-raca.php",
+    "cena_povodna": "505 €",
+    "spolu_cena": "505 €",
+    "efektivna_cena": 505,
+    "datum_str": "05.12.2026",
+    "datum_iso": "2026-12-05",
+    "lokalita": "NOVOSTAVBE JÉGEHO ALEJ (Rača)",
+    "lat": 48.211546415,
+    "lng": 17.156279329,
+    "farba": "green"
+  },
+  "bazos_198228073": {
+    "id": "bazos_198228073",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198228073/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "500 €",
+    "spolu_cena": "500 €",
+    "efektivna_cena": 500,
+    "datum_str": "05.12.2026",
+    "datum_iso": "2026-12-05",
+    "lokalita": "FLORIÁNSKA (Staré Mesto)",
+    "lat": 48.152411173406,
+    "lng": 17.118624443919,
+    "farba": "green"
   }
 }
