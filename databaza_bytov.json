@@ -79,8 +79,8 @@
     "cena_povodna": "670 €",
     "spolu_cena": "670 €",
     "efektivna_cena": 670,
-    "datum_str": "06.12.2026",
-    "datum_iso": "2026-12-06",
+    "datum_str": "07.12.2026",
+    "datum_iso": "2026-12-07",
     "lokalita": "PSČ: 841 04 (Ružinov)",
     "lat": 48.1502245,
     "lng": 17.0621226,
@@ -420,8 +420,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "06.12.2026",
-    "datum_iso": "2026-12-06",
+    "datum_str": "07.12.2026",
+    "datum_iso": "2026-12-07",
     "lokalita": "PSČ: 821 01",
     "lat": 48.1536448,
     "lng": 17.1566781,
@@ -458,7 +458,7 @@
     "efektivna_cena": 530,
     "datum_str": "01.12.2026",
     "datum_iso": "2026-12-01",
-    "lokalita": "PSČ: 830 00 (Ružinov)",
+    "lokalita": "PSČ: 830 00",
     "lat": 48.1896401,
     "lng": 17.1228167,
     "farba": "orange",
@@ -477,8 +477,8 @@
     "cena_povodna": "620 €",
     "spolu_cena": "620 €",
     "efektivna_cena": 620,
-    "datum_str": "06.12.2026",
-    "datum_iso": "2026-12-06",
+    "datum_str": "07.12.2026",
+    "datum_iso": "2026-12-07",
     "lokalita": "PSČ: 811 09",
     "lat": 48.1433615,
     "lng": 17.1221656,
@@ -515,7 +515,7 @@
     "efektivna_cena": 640,
     "datum_str": "01.12.2026",
     "datum_iso": "2026-12-01",
-    "lokalita": "PSČ: 851 05 (Nové Mesto)",
+    "lokalita": "PSČ: 851 05 (Staré Mesto)",
     "lat": 48.1060532,
     "lng": 17.1075321,
     "farba": "orange",
@@ -633,8 +633,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "06.12.2026",
-    "datum_iso": "2026-12-06",
+    "datum_str": "07.12.2026",
+    "datum_iso": "2026-12-07",
     "lokalita": "PSČ: 930 41 (Dúbravka)",
     "lat": 48.154892047,
     "lng": 17.120700574,
@@ -1054,7 +1054,13 @@
     "lokalita": "PSČ: 841 05",
     "lat": 48.1550801,
     "lng": 17.0463776,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198186716/2-izbovy-byt-s-terasou-a-vyhladom-na-rakusko-kresankova.php"
+      }
+    ]
   },
   "bazos_198195271": {
     "id": "bazos_198195271",
@@ -1250,6 +1256,21 @@
     "lokalita": "PSČ: 851 01 (Petržalka)",
     "lat": 48.1181093,
     "lng": 17.1069707,
+    "farba": "orange"
+  },
+  "bazos_198268682": {
+    "id": "bazos_198268682",
+    "zdroj": "Bazoš",
+    "titulok": "HALO reality - Prenájom, jednoizbový byt Bratislava Petržalk",
+    "odkaz": "https://reality.bazos.sk/inzerat/198268682/halo-reality-prenajom-jednoizbovy-byt-bratislava-petrzalk.php",
+    "cena_povodna": "700 €",
+    "spolu_cena": "700 €",
+    "efektivna_cena": 700,
+    "datum_str": "07.12.2026",
+    "datum_iso": "2026-12-07",
+    "lokalita": "PSČ: 850 00",
+    "lat": 48.123911,
+    "lng": 17.11186,
     "farba": "orange"
   }
 }
