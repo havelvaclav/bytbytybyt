@@ -437,10 +437,10 @@
     "efektivna_cena": 420,
     "datum_str": "01.12.2026",
     "datum_iso": "2026-12-01",
-    "lokalita": "Jiraskova (Dúbravka)",
-    "lat": 48.180915699,
-    "lng": 17.044989933,
-    "farba": "green",
+    "lokalita": "PSČ: 841 02 (Dúbravka)",
+    "lat": 48.1949026,
+    "lng": 17.0334999,
+    "farba": "orange",
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
@@ -458,7 +458,7 @@
     "efektivna_cena": 530,
     "datum_str": "01.12.2026",
     "datum_iso": "2026-12-01",
-    "lokalita": "PSČ: 830 00",
+    "lokalita": "PSČ: 830 00 (Ružinov)",
     "lat": 48.1896401,
     "lng": 17.1228167,
     "farba": "orange",
@@ -880,7 +880,13 @@
     "lokalita": "PSČ: 841 02",
     "lat": 48.1949026,
     "lng": 17.0334999,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198173432/prenajom-garsonka-na-sekurisovej-ulici-bratislava.php"
+      }
+    ]
   },
   "bazos_198165219": {
     "id": "bazos_198165219",
@@ -1175,9 +1181,9 @@
     "efektivna_cena": 505,
     "datum_str": "05.12.2026",
     "datum_iso": "2026-12-05",
-    "lokalita": "NOVOSTAVBE JÉGEHO ALEJ (Rača)",
-    "lat": 48.211546415,
-    "lng": 17.156279329,
+    "lokalita": "OVOCNÉ SADY - IVÁNSKA CESTA (Rača)",
+    "lat": 48.174789591095,
+    "lng": 17.199328988826,
     "farba": "green"
   },
   "bazos_198228073": {
@@ -1194,5 +1200,56 @@
     "lat": 48.152411173406,
     "lng": 17.118624443919,
     "farba": "green"
+  },
+  "bazos_198252931": {
+    "id": "bazos_198252931",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198252931/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "650 €",
+    "spolu_cena": "650 €",
+    "efektivna_cena": 650,
+    "datum_str": "06.12.2026",
+    "datum_iso": "2026-12-06",
+    "lokalita": "PSČ: 851 01 (Staré Mesto)",
+    "lat": 48.1181093,
+    "lng": 17.1069707,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198251480/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198252587": {
+    "id": "bazos_198252587",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198252587/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "500 €",
+    "spolu_cena": "500 €",
+    "efektivna_cena": 500,
+    "datum_str": "06.12.2026",
+    "datum_iso": "2026-12-06",
+    "lokalita": "PSČ: 821 02 (Petržalka)",
+    "lat": 48.1582936,
+    "lng": 17.1633484,
+    "farba": "orange"
+  },
+  "bazos_198251355": {
+    "id": "bazos_198251355",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198251355/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "629 €",
+    "spolu_cena": "629 €",
+    "efektivna_cena": 629,
+    "datum_str": "06.12.2026",
+    "datum_iso": "2026-12-06",
+    "lokalita": "PSČ: 851 01 (Petržalka)",
+    "lat": 48.1181093,
+    "lng": 17.1069707,
+    "farba": "orange"
   }
 }
