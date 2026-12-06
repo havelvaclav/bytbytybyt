@@ -20,27 +20,6 @@
       }
     ]
   },
-  "bazos_197785480": {
-    "id": "bazos_197785480",
-    "zdroj": "Bazoš",
-    "titulok": "PRENÁJOM | 1-IZBOVÝ BYT | TERASA 30 m², BRATISLAVA-PETRŽALKA",
-    "odkaz": "https://reality.bazos.sk/inzerat/197785480/prenajom-1-izbovy-byt-terasa-30-m-bratislava-petrzalka.php",
-    "cena_povodna": "630 €",
-    "spolu_cena": "630 €",
-    "efektivna_cena": 630,
-    "datum_str": "29.11.2026",
-    "datum_iso": "2026-11-29",
-    "lokalita": "PSČ: 851 07 (Petržalka)",
-    "lat": 48.0995306,
-    "lng": 17.1308633,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/197785480/prenajom-1-izbovy-byt-terasa-30-m-bratislava-petrzalka.php"
-      }
-    ]
-  },
   "bazos_197877535": {
     "id": "bazos_197877535",
     "zdroj": "Bazoš",
@@ -125,48 +104,6 @@
       {
         "zdroj": "Bazoš",
         "odkaz": "https://reality.bazos.sk/inzerat/197933477/prenajom-garsonky-trencianska-ul-oc-nivy-ruzinov.php"
-      }
-    ]
-  },
-  "bazos_198014247": {
-    "id": "bazos_198014247",
-    "zdroj": "Bazoš",
-    "titulok": "IZBA NA PRENÁJOM – BRATISLAVA",
-    "odkaz": "https://reality.bazos.sk/inzerat/198014247/izba-na-prenajom-bratislava.php",
-    "cena_povodna": "350 €",
-    "spolu_cena": "350 €",
-    "efektivna_cena": 350,
-    "datum_str": "29.11.2026",
-    "datum_iso": "2026-11-29",
-    "lokalita": "PSČ: 851 04 (Petržalka)",
-    "lat": 48.1273452,
-    "lng": 17.1278204,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198014247/izba-na-prenajom-bratislava.php"
-      }
-    ]
-  },
-  "bazos_198011454": {
-    "id": "bazos_198011454",
-    "zdroj": "Bazoš",
-    "titulok": "RentHub | moderný 1,5i byt v novostavbe | Blumentál | Radlin",
-    "odkaz": "https://reality.bazos.sk/inzerat/198011454/renthub-moderny-15i-byt-v-novostavbe-blumental-radlin.php",
-    "cena_povodna": "670 €",
-    "spolu_cena": "670 €",
-    "efektivna_cena": 670,
-    "datum_str": "29.11.2026",
-    "datum_iso": "2026-11-29",
-    "lokalita": "PSČ: 811 07",
-    "lat": 48.1533318,
-    "lng": 17.1195813,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198011454/renthub-moderny-15i-byt-v-novostavbe-blumental-radlin.php"
       }
     ]
   },
