@@ -532,9 +532,9 @@
     "efektivna_cena": 434,
     "datum_str": "07.12.2026",
     "datum_iso": "2026-12-07",
-    "lokalita": "kmeťová (Staré Mesto)",
-    "lat": 48.15498355923,
-    "lng": 17.12141287379,
+    "lokalita": "Stromová (Staré Mesto)",
+    "lat": 48.162105677233,
+    "lng": 17.097674620506,
     "farba": "green",
     "dalsie_odkazy": [
       {
@@ -625,10 +625,10 @@
     "efektivna_cena": 670,
     "datum_str": "07.12.2026",
     "datum_iso": "2026-12-07",
-    "lokalita": "PSČ: 821 01 (Nivy)",
-    "lat": 48.1536448,
-    "lng": 17.1566781,
-    "farba": "orange",
+    "lokalita": "Pažítková (Ružinov)",
+    "lat": 48.152362438578,
+    "lng": 17.150451394248,
+    "farba": "green",
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
@@ -891,8 +891,8 @@
     "cena_povodna": "600 €",
     "spolu_cena": "600 €",
     "efektivna_cena": 600,
-    "datum_str": "09.12.2026",
-    "datum_iso": "2026-12-09",
+    "datum_str": "10.12.2026",
+    "datum_iso": "2026-12-10",
     "lokalita": "Hriňovská (Staré Mesto)",
     "lat": 48.156806711153,
     "lng": 17.083299366662,
@@ -908,7 +908,7 @@
     "efektivna_cena": 478,
     "datum_str": "09.12.2026",
     "datum_iso": "2026-12-09",
-    "lokalita": "Kyjevská (Nové Mesto)",
+    "lokalita": "Kyjevská (Ružinov)",
     "lat": 48.16815715458,
     "lng": 17.121692773309,
     "farba": "green",
@@ -995,7 +995,7 @@
     "efektivna_cena": 700,
     "datum_str": "09.12.2026",
     "datum_iso": "2026-12-09",
-    "lokalita": "PSČ: 821 05 (Ružinov)",
+    "lokalita": "PSČ: 821 05",
     "lat": 48.144834,
     "lng": 17.1686815,
     "farba": "orange"
@@ -1076,9 +1076,81 @@
     "efektivna_cena": 590,
     "datum_str": "09.12.2026",
     "datum_iso": "2026-12-09",
-    "lokalita": "PSČ: 851 03",
+    "lokalita": "PSČ: 851 03 (Karlova Ves)",
     "lat": 48.1225228,
     "lng": 17.1161139,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198351981/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198389507": {
+    "id": "bazos_198389507",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198389507/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "649 €",
+    "spolu_cena": "649 €",
+    "efektivna_cena": 649,
+    "datum_str": "10.12.2026",
+    "datum_iso": "2026-12-10",
+    "lokalita": "PSČ: 831 03 (Karlova Ves)",
+    "lat": 48.1649786,
+    "lng": 17.1309307,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198386363/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198388761": {
+    "id": "bazos_198388761",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198388761/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "499 €",
+    "spolu_cena": "499 €",
+    "efektivna_cena": 499,
+    "datum_str": "10.12.2026",
+    "datum_iso": "2026-12-10",
+    "lokalita": "PSČ: 851 03 (Karlova Ves)",
+    "lat": 48.1225228,
+    "lng": 17.1161139,
+    "farba": "orange"
+  },
+  "bazos_198387370": {
+    "id": "bazos_198387370",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198387370/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "550 €",
+    "spolu_cena": "550 €",
+    "efektivna_cena": 550,
+    "datum_str": "10.12.2026",
+    "datum_iso": "2026-12-10",
+    "lokalita": "PSČ: 821 07 (Karlova Ves)",
+    "lat": 48.1453315,
+    "lng": 17.2073352,
+    "farba": "orange"
+  },
+  "bazos_198386559": {
+    "id": "bazos_198386559",
+    "zdroj": "Bazoš",
+    "titulok": "Exkluzívne na prenájom - útulná garsonka v bezpečnom 4 podla",
+    "odkaz": "https://reality.bazos.sk/inzerat/198386559/exkluzivne-na-prenajom-utulna-garsonka-v-bezpecnom-4-podla.php",
+    "cena_povodna": "620 €",
+    "spolu_cena": "620 €",
+    "efektivna_cena": 620,
+    "datum_str": "10.12.2026",
+    "datum_iso": "2026-12-10",
+    "lokalita": "PSČ: 821 03",
+    "lat": 48.1548806,
+    "lng": 17.1672305,
     "farba": "orange"
   }
 }
