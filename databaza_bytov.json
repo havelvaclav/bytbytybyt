@@ -132,9 +132,9 @@
     "efektivna_cena": 620,
     "datum_str": "11.12.2026",
     "datum_iso": "2026-12-11",
-    "lokalita": "Nejedlého (Nové Mesto)",
-    "lat": 48.174022044,
-    "lng": 17.135894731,
+    "lokalita": "Nejedlého (Ružinov)",
+    "lat": 48.157624283,
+    "lng": 17.151263798,
     "farba": "green",
     "dalsie_odkazy": [
       {
@@ -1112,5 +1112,20 @@
     "lat": 48.1536448,
     "lng": 17.1566781,
     "farba": "orange"
+  },
+  "bazos_198621397": {
+    "id": "bazos_198621397",
+    "zdroj": "Bazoš",
+    "titulok": "Podunajska ul., novy mensi byt pre 1 osobu",
+    "odkaz": "https://reality.bazos.sk/inzerat/198621397/podunajska-ul-novy-mensi-byt-pre-1-osobu.php",
+    "cena_povodna": "580 €",
+    "spolu_cena": "580 €",
+    "efektivna_cena": 580,
+    "datum_str": "17.12.2026",
+    "datum_iso": "2026-12-17",
+    "lokalita": "Podunajska",
+    "lat": 48.142011255873,
+    "lng": 17.197877395328,
+    "farba": "green"
   }
 }
