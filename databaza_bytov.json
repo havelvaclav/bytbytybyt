@@ -35,21 +35,6 @@
     "lng": 17.0621226,
     "farba": "orange"
   },
-  "bazos_198107834": {
-    "id": "bazos_198107834",
-    "zdroj": "Bazoš",
-    "titulok": "Prenájom | 2-izbový byt na ulici Dunajská | Bratislava",
-    "odkaz": "https://reality.bazos.sk/inzerat/198107834/prenajom-2-izbovy-byt-na-ulici-dunajska-bratislava.php",
-    "cena_povodna": "620 €",
-    "spolu_cena": "620 €",
-    "efektivna_cena": 620,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "PSČ: 811 09",
-    "lat": 48.1433615,
-    "lng": 17.1221656,
-    "farba": "orange"
-  },
   "bazos_198297827": {
     "id": "bazos_198297827",
     "zdroj": "Bazoš",
@@ -107,21 +92,6 @@
       }
     ]
   },
-  "bazos_198316851": {
-    "id": "bazos_198316851",
-    "zdroj": "Bazoš",
-    "titulok": "NEZÁBUDKOVÁ  - garsónka s internetom",
-    "odkaz": "https://reality.bazos.sk/inzerat/198316851/garsonka-na-nezabudkovej-ulici-s-internetom.php",
-    "cena_povodna": "420 €",
-    "spolu_cena": "420 €",
-    "efektivna_cena": 420,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "PSČ: 821 01",
-    "lat": 48.1536448,
-    "lng": 17.1566781,
-    "farba": "orange"
-  },
   "bazos_198333617": {
     "id": "bazos_198333617",
     "zdroj": "Bazoš",
@@ -130,8 +100,8 @@
     "cena_povodna": "480 €",
     "spolu_cena": "480 €",
     "efektivna_cena": 480,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
+    "datum_str": "17.12.2026",
+    "datum_iso": "2026-12-17",
     "lokalita": "PSČ: 821 01",
     "lat": 48.1536448,
     "lng": 17.1566781,
@@ -152,78 +122,6 @@
     "lng": 17.083299366662,
     "farba": "green"
   },
-  "bazos_198389507": {
-    "id": "bazos_198389507",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198389507/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "649 €",
-    "spolu_cena": "649 €",
-    "efektivna_cena": 649,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "PSČ: 831 03 (Karlova Ves)",
-    "lat": 48.1649786,
-    "lng": 17.1309307,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198386363/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198388761": {
-    "id": "bazos_198388761",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198388761/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "499 €",
-    "spolu_cena": "499 €",
-    "efektivna_cena": 499,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "PSČ: 851 03 (Nové Mesto)",
-    "lat": 48.1225228,
-    "lng": 17.1161139,
-    "farba": "orange"
-  },
-  "bazos_198387370": {
-    "id": "bazos_198387370",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198387370/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "550 €",
-    "spolu_cena": "550 €",
-    "efektivna_cena": 550,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "PSČ: 821 07 (Nové Mesto)",
-    "lat": 48.1453315,
-    "lng": 17.2073352,
-    "farba": "orange"
-  },
-  "bazos_198386559": {
-    "id": "bazos_198386559",
-    "zdroj": "Bazoš",
-    "titulok": "Exkluzívne na prenájom - útulná garsonka v bezpečnom 4 podla",
-    "odkaz": "https://reality.bazos.sk/inzerat/198386559/exkluzivne-na-prenajom-utulna-garsonka-v-bezpecnom-4-podla.php",
-    "cena_povodna": "620 €",
-    "spolu_cena": "620 €",
-    "efektivna_cena": 620,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "PSČ: 821 03",
-    "lat": 48.1548806,
-    "lng": 17.1672305,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198386559/exkluzivne-na-prenajom-utulna-garsonka-v-bezpecnom-4-podla.php"
-      }
-    ]
-  },
   "bazos_198410366": {
     "id": "bazos_198410366",
     "zdroj": "Bazoš",
@@ -242,48 +140,6 @@
       {
         "zdroj": "Bazoš",
         "odkaz": "https://reality.bazos.sk/inzerat/198410366/novostavba-1-izbovy-byt-nejedleho-ulica-bratislava-iv-dub.php"
-      }
-    ]
-  },
-  "bazos_198395286": {
-    "id": "bazos_198395286",
-    "zdroj": "Bazoš",
-    "titulok": "Na prenájom zariadená garsónka na Závodnej ulici, Bratislava",
-    "odkaz": "https://reality.bazos.sk/inzerat/198395286/na-prenajom-zariadena-garsonka-na-zavodnej-ulici-bratislava.php",
-    "cena_povodna": "500 €",
-    "spolu_cena": "500 €",
-    "efektivna_cena": 500,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "Tematinská (Petržalka)",
-    "lat": 48.109329468859,
-    "lng": 17.112318735221,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198395286/na-prenajom-zariadena-garsonka-na-zavodnej-ulici-bratislava.php"
-      }
-    ]
-  },
-  "bazos_198394758": {
-    "id": "bazos_198394758",
-    "zdroj": "Bazoš",
-    "titulok": "Garsónka v dobrej lokalite - Záhradnícka, Bratislava",
-    "odkaz": "https://reality.bazos.sk/inzerat/198394758/garsonka-v-dobrej-lokalite-zahradnicka-bratislava.php",
-    "cena_povodna": "620 €",
-    "spolu_cena": "620 €",
-    "efektivna_cena": 620,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "PSČ: 821 08",
-    "lat": 48.1582055,
-    "lng": 17.1398196,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198394758/garsonka-v-dobrej-lokalite-zahradnicka-bratislava.php"
       }
     ]
   },
@@ -488,51 +344,6 @@
     "lng": 17.199328988826,
     "farba": "green"
   },
-  "bazos_198389648": {
-    "id": "bazos_198389648",
-    "zdroj": "Bazoš",
-    "titulok": "Prenájom 3i byt - Dúbravka Bratislava, loggia, klíma",
-    "odkaz": "https://reality.bazos.sk/inzerat/198389648/prenajom-3i-byt-dubravka-bratislava-loggia-klima.php",
-    "cena_povodna": "V texte",
-    "spolu_cena": null,
-    "efektivna_cena": null,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "PSČ: 841 01 (Dúbravka)",
-    "lat": 48.1845444,
-    "lng": 17.0151322,
-    "farba": "orange"
-  },
-  "bazos_198389594": {
-    "id": "bazos_198389594",
-    "zdroj": "Bazoš",
-    "titulok": "Prenájom 2-izbový byt s terasou, parking, Bory, Bratislava",
-    "odkaz": "https://reality.bazos.sk/inzerat/198389594/prenajom-2-izbovy-byt-s-terasou-parking-bory-bratislava.php",
-    "cena_povodna": "V texte",
-    "spolu_cena": null,
-    "efektivna_cena": null,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "PSČ: 841 07 (Dúbravka)",
-    "lat": 48.207205,
-    "lng": 16.9747093,
-    "farba": "orange"
-  },
-  "bazos_198389513": {
-    "id": "bazos_198389513",
-    "zdroj": "Bazoš",
-    "titulok": "🏙️ Prenájom garsónky, Centrum, Obchodná ul., Bratislava 🏙️",
-    "odkaz": "https://reality.bazos.sk/inzerat/198389513/prenajom-garsonky-centrum-obchodna-ul-bratislava.php",
-    "cena_povodna": "V texte",
-    "spolu_cena": null,
-    "efektivna_cena": null,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "Obchodná (Dúbravka)",
-    "lat": 48.180915699,
-    "lng": 17.044989933,
-    "farba": "green"
-  },
   "bazos_198520932": {
     "id": "bazos_198520932",
     "zdroj": "Bazoš",
@@ -541,8 +352,8 @@
     "cena_povodna": "570 €",
     "spolu_cena": "570 €",
     "efektivna_cena": 570,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
+    "datum_str": "17.12.2026",
+    "datum_iso": "2026-12-17",
     "lokalita": "PSČ: 850 00",
     "lat": 48.123911,
     "lng": 17.11186,
@@ -726,8 +537,8 @@
     "cena_povodna": "700 €",
     "spolu_cena": "700 €",
     "efektivna_cena": 700,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
+    "datum_str": "17.12.2026",
+    "datum_iso": "2026-12-17",
     "lokalita": "PSČ: 821 07 (Petržalka)",
     "lat": 48.1453315,
     "lng": 17.2073352,
@@ -867,8 +678,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
+    "datum_str": "17.12.2026",
+    "datum_iso": "2026-12-17",
     "lokalita": "Muškátová",
     "lat": 48.150945771548,
     "lng": 17.159071983725,
@@ -882,8 +693,8 @@
     "cena_povodna": "650 €",
     "spolu_cena": "650 €",
     "efektivna_cena": 650,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
+    "datum_str": "17.12.2026",
+    "datum_iso": "2026-12-17",
     "lokalita": "PSČ: 811 01 (Nové Mesto)",
     "lat": 48.1423729,
     "lng": 17.099143,
@@ -1052,27 +863,6 @@
     "lng": 17.1082667,
     "farba": "orange"
   },
-  "bazos_198383778": {
-    "id": "bazos_198383778",
-    "zdroj": "Bazoš",
-    "titulok": "NA PRENÁJOM | 1,5-IZBOVÝ BYT | ZÁVODU MATADOR | PETRŽALKA",
-    "odkaz": "https://reality.bazos.sk/inzerat/198383778/na-prenajom-15-izbovy-byt-zavodu-matador-petrzalka.php",
-    "cena_povodna": "650 €",
-    "spolu_cena": "650 €",
-    "efektivna_cena": 650,
-    "datum_str": "10.12.2026",
-    "datum_iso": "2026-12-10",
-    "lokalita": "Bratislavská (Petržalka)",
-    "lat": 48.11618,
-    "lng": 17.10781,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198383778/na-prenajom-15-izbovy-byt-zavodu-matador-petrzalka.php"
-      }
-    ]
-  },
   "bazos_198544085": {
     "id": "bazos_198544085",
     "zdroj": "Bazoš",
@@ -1096,8 +886,8 @@
     "cena_povodna": "520 €",
     "spolu_cena": "520 €",
     "efektivna_cena": 520,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
+    "datum_str": "17.12.2026",
+    "datum_iso": "2026-12-17",
     "lokalita": "1. Mája oproti hotel",
     "lat": 48.209711229625,
     "lng": 16.979656280605,
