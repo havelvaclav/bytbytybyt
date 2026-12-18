@@ -785,10 +785,10 @@
     "efektivna_cena": 505,
     "datum_str": "15.12.2026",
     "datum_iso": "2026-12-15",
-    "lokalita": "Kuklovská (Karlova Ves)",
-    "lat": 48.161839460482,
-    "lng": 17.044741913061,
-    "farba": "green",
+    "lokalita": "PSČ: 841 02 (Dúbravka)",
+    "lat": 48.1949026,
+    "lng": 17.0334999,
+    "farba": "orange",
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
@@ -846,10 +846,10 @@
     "efektivna_cena": null,
     "datum_str": "15.12.2026",
     "datum_iso": "2026-12-15",
-    "lokalita": "sv. Františka (Karlova Ves)",
-    "lat": 48.16017,
-    "lng": 17.0517934,
-    "farba": "green"
+    "lokalita": "PSČ: 841 01 (Dúbravka)",
+    "lat": 48.1845444,
+    "lng": 17.0151322,
+    "farba": "orange"
   },
   "bazos_198572393": {
     "id": "bazos_198572393",
@@ -876,9 +876,9 @@
     "efektivna_cena": 620,
     "datum_str": "16.12.2026",
     "datum_iso": "2026-12-16",
-    "lokalita": "Medená (Staré Mesto)",
-    "lat": 48.141057874853,
-    "lng": 17.111925924629,
+    "lokalita": "PODUNAJSKÁ",
+    "lat": 48.142011255873,
+    "lng": 17.197877395328,
     "farba": "green"
   },
   "bazos_198582743": {
@@ -921,9 +921,9 @@
     "efektivna_cena": 653,
     "datum_str": "16.12.2026",
     "datum_iso": "2026-12-16",
-    "lokalita": "Medená (Staré Mesto)",
-    "lat": 48.141057874853,
-    "lng": 17.111925924629,
+    "lokalita": "PODUNAJSKÁ",
+    "lat": 48.142011255873,
+    "lng": 17.197877395328,
     "farba": "green",
     "dalsie_odkazy": [
       {
@@ -946,9 +946,9 @@
     "efektivna_cena": 570,
     "datum_str": "16.12.2026",
     "datum_iso": "2026-12-16",
-    "lokalita": "Medená (Staré Mesto)",
-    "lat": 48.141057874853,
-    "lng": 17.111925924629,
+    "lokalita": "PODUNAJSKÁ",
+    "lat": 48.142011255873,
+    "lng": 17.197877395328,
     "farba": "green"
   },
   "bazos_198575163": {
@@ -1076,5 +1076,41 @@
     "lat": 48.142011255873,
     "lng": 17.197877395328,
     "farba": "green"
+  },
+  "bazos_198633459": {
+    "id": "bazos_198633459",
+    "zdroj": "Bazoš",
+    "titulok": "AXIS REAL | Moderný 2i byt, LODŽIA, GARÁŽ, TAMMI, Dúbravka,",
+    "odkaz": "https://reality.bazos.sk/inzerat/198633459/axis-real-moderny-2i-byt-lodzia-garaz-tammi-dubravka.php",
+    "cena_povodna": "680 €",
+    "spolu_cena": "680 €",
+    "efektivna_cena": 680,
+    "datum_str": "18.12.2026",
+    "datum_iso": "2026-12-18",
+    "lokalita": "PSČ: 841 02 (Dúbravka)",
+    "lat": 48.1949026,
+    "lng": 17.0334999,
+    "farba": "orange"
+  },
+  "bazos_198633447": {
+    "id": "bazos_198633447",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198633447/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "698 €",
+    "spolu_cena": "698 €",
+    "efektivna_cena": 698,
+    "datum_str": "18.12.2026",
+    "datum_iso": "2026-12-18",
+    "lokalita": "PODUNAJSKÁ",
+    "lat": 48.142011255873,
+    "lng": 17.197877395328,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198575163/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
   }
 }
