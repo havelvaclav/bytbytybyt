@@ -416,10 +416,10 @@
     "efektivna_cena": 690,
     "datum_str": "14.12.2026",
     "datum_iso": "2026-12-14",
-    "lokalita": "ŠKULTÉTYHO",
-    "lat": 48.161912794766,
-    "lng": 17.124210585432,
-    "farba": "green",
+    "lokalita": "PSČ: 811 08",
+    "lat": 48.1483597,
+    "lng": 17.1188807,
+    "farba": "orange",
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
@@ -635,9 +635,9 @@
     "efektivna_cena": 680,
     "datum_str": "18.12.2026",
     "datum_iso": "2026-12-18",
-    "lokalita": "Muškátová (Staré Mesto)",
-    "lat": 48.15039,
-    "lng": 17.09002,
+    "lokalita": "Latorická (Podunajské Biskupice)",
+    "lat": 48.135284449425,
+    "lng": 17.211816423913,
     "farba": "green"
   },
   "bazos_198139247": {
@@ -1193,5 +1193,20 @@
     "lat": 48.1433615,
     "lng": 17.1221656,
     "farba": "orange"
+  },
+  "bazos_198644647": {
+    "id": "bazos_198644647",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom - zariadený 1i byt v Starom Meste",
+    "odkaz": "https://reality.bazos.sk/inzerat/198644647/prenajom-zariadeny-1i-byt-v-starom-meste.php",
+    "cena_povodna": "520 €",
+    "spolu_cena": "520 €",
+    "efektivna_cena": 520,
+    "datum_str": "18.12.2026",
+    "datum_iso": "2026-12-18",
+    "lokalita": "Medená (Staré Mesto)",
+    "lat": 48.141057874853,
+    "lng": 17.111925924629,
+    "farba": "green"
   }
 }
