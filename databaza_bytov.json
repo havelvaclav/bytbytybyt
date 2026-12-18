@@ -69,7 +69,13 @@
     "lokalita": "PSČ: 851 04",
     "lat": 48.1273452,
     "lng": 17.1278204,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198305411/na-prenajom-garzonka-s-loggiou-sustekova-petrzalka.php"
+      }
+    ]
   },
   "bazos_198322359": {
     "id": "bazos_198322359",
@@ -629,9 +635,9 @@
     "efektivna_cena": 680,
     "datum_str": "18.12.2026",
     "datum_iso": "2026-12-18",
-    "lokalita": "Muškátová",
-    "lat": 48.150945771548,
-    "lng": 17.159071983725,
+    "lokalita": "Muškátová (Staré Mesto)",
+    "lat": 48.15039,
+    "lng": 17.09002,
     "farba": "green"
   },
   "bazos_198139247": {
@@ -1112,5 +1118,80 @@
         "odkaz": "https://reality.bazos.sk/inzerat/198575163/realitny-kancelaria-realadr-sro.php"
       }
     ]
+  },
+  "bazos_198638855": {
+    "id": "bazos_198638855",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198638855/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "570 €",
+    "spolu_cena": "570 €",
+    "efektivna_cena": 570,
+    "datum_str": "18.12.2026",
+    "datum_iso": "2026-12-18",
+    "lokalita": "PODUNAJSKÁ",
+    "lat": 48.142011255873,
+    "lng": 17.197877395328,
+    "farba": "green"
+  },
+  "bazos_198637891": {
+    "id": "bazos_198637891",
+    "zdroj": "Bazoš",
+    "titulok": "2 izbový  byt, 71 m2,  byt. komplex KOLOSEO, BA - NOVÉ MESTO",
+    "odkaz": "https://reality.bazos.sk/inzerat/198637891/2-izbovy-byt-71-m2-byt-komplex-koloseo-ba-nove-mesto.php",
+    "cena_povodna": "640 €",
+    "spolu_cena": "640 €",
+    "efektivna_cena": 640,
+    "datum_str": "18.12.2026",
+    "datum_iso": "2026-12-18",
+    "lokalita": "PSČ: 830 00 (Nové Mesto)",
+    "lat": 48.1896401,
+    "lng": 17.1228167,
+    "farba": "orange"
+  },
+  "bazos_198637093": {
+    "id": "bazos_198637093",
+    "zdroj": "Bazoš",
+    "titulok": "Ponúkam garsónku top ponuka",
+    "odkaz": "https://reality.bazos.sk/inzerat/198637093/ponukam-garsonku-top-ponuka.php",
+    "cena_povodna": "390 €",
+    "spolu_cena": "390 €",
+    "efektivna_cena": 390,
+    "datum_str": "18.12.2026",
+    "datum_iso": "2026-12-18",
+    "lokalita": "PSČ: 811 09 (Nové Mesto)",
+    "lat": 48.1433615,
+    "lng": 17.1221656,
+    "farba": "orange"
+  },
+  "bazos_198636678": {
+    "id": "bazos_198636678",
+    "zdroj": "Bazoš",
+    "titulok": "Ponúkam krásny byt 2izbovy moderný",
+    "odkaz": "https://reality.bazos.sk/inzerat/198636678/ponukam-krasny-byt-2izbovy-moderny.php",
+    "cena_povodna": "580 €",
+    "spolu_cena": "580 €",
+    "efektivna_cena": 580,
+    "datum_str": "18.12.2026",
+    "datum_iso": "2026-12-18",
+    "lokalita": "PSČ: 821 03",
+    "lat": 48.1548806,
+    "lng": 17.1672305,
+    "farba": "orange"
+  },
+  "bazos_198636581": {
+    "id": "bazos_198636581",
+    "zdroj": "Bazoš",
+    "titulok": "Ponúkam na prenájom moderne zariadený 2-izbovy byt",
+    "odkaz": "https://reality.bazos.sk/inzerat/198636581/ponukam-na-prenajom-moderne-zariadeny-2-izbovy-byt.php",
+    "cena_povodna": "600 €",
+    "spolu_cena": "600 €",
+    "efektivna_cena": 600,
+    "datum_str": "18.12.2026",
+    "datum_iso": "2026-12-18",
+    "lokalita": "PSČ: 811 09",
+    "lat": 48.1433615,
+    "lng": 17.1221656,
+    "farba": "orange"
   }
 }
