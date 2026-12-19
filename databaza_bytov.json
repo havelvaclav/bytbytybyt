@@ -867,6 +867,14 @@
       {
         "zdroj": "Bazoš",
         "odkaz": "https://reality.bazos.sk/inzerat/198574373/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198574935/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198574373/realitny-kancelaria-realadr-sro.php"
       }
     ]
   },
@@ -1136,5 +1144,47 @@
     "lat": 48.141057874853,
     "lng": 17.111925924629,
     "farba": "green"
+  },
+  "bazos_198658953": {
+    "id": "bazos_198658953",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198658953/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "698 €",
+    "spolu_cena": "698 €",
+    "efektivna_cena": 698,
+    "datum_str": "19.12.2026",
+    "datum_iso": "2026-12-19",
+    "lokalita": "PODUNAJSKÁ",
+    "lat": 48.142011255873,
+    "lng": 17.197877395328,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198575163/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198528792": {
+    "id": "bazos_198528792",
+    "zdroj": "Bazoš",
+    "titulok": "1-izbový byt, novostavba, balkón, parkovanie – Ivanka pri Du",
+    "odkaz": "https://reality.bazos.sk/inzerat/198528792/1-izbovy-byt-novostavba-balkon-parkovanie-ivanka-pri-du.php",
+    "cena_povodna": "550 €",
+    "spolu_cena": "550 €",
+    "efektivna_cena": 550,
+    "datum_str": "15.12.2026",
+    "datum_iso": "2026-12-15",
+    "lokalita": "PSČ: 900 28",
+    "lat": 48.154892047,
+    "lng": 17.120700574,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198528792/1-izbovy-byt-novostavba-balkon-parkovanie-ivanka-pri-du.php"
+      }
+    ]
   }
 }
