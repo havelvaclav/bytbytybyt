@@ -128,63 +128,6 @@
     "lng": 17.083299366662,
     "farba": "green"
   },
-  "bazos_198455326": {
-    "id": "bazos_198455326",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198455326/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "649 €",
-    "spolu_cena": "649 €",
-    "efektivna_cena": 649,
-    "datum_str": "12.12.2026",
-    "datum_iso": "2026-12-12",
-    "lokalita": "PSČ: 831 01 (Kramáre)",
-    "lat": 48.1698869,
-    "lng": 17.1082667,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198449479/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198448838": {
-    "id": "bazos_198448838",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198448838/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "590 €",
-    "spolu_cena": "590 €",
-    "efektivna_cena": 590,
-    "datum_str": "12.12.2026",
-    "datum_iso": "2026-12-12",
-    "lokalita": "PSČ: 851 02 (Nové Mesto)",
-    "lat": 48.115408,
-    "lng": 17.1170814,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198448424/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198446919": {
-    "id": "bazos_198446919",
-    "zdroj": "Bazoš",
-    "titulok": "Realitná kancelária Realadr s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198446919/realitna-kancelaria-realadr-sro.php",
-    "cena_povodna": "620 €",
-    "spolu_cena": "620 €",
-    "efektivna_cena": 620,
-    "datum_str": "12.12.2026",
-    "datum_iso": "2026-12-12",
-    "lokalita": "PSČ: 831 02 (Nové Mesto)",
-    "lat": 48.1754087,
-    "lng": 17.1158206,
-    "farba": "orange"
-  },
   "bazos_198444940": {
     "id": "bazos_198444940",
     "zdroj": "Bazoš",
@@ -284,21 +227,6 @@
       }
     ]
   },
-  "bazos_198458293": {
-    "id": "bazos_198458293",
-    "zdroj": "Bazoš",
-    "titulok": "2-izbový byt s obývacou kuchyňou",
-    "odkaz": "https://reality.bazos.sk/inzerat/198458293/2-izbovy-byt-s-obyvacou-kuchynou.php",
-    "cena_povodna": "V texte",
-    "spolu_cena": null,
-    "efektivna_cena": null,
-    "datum_str": "12.12.2026",
-    "datum_iso": "2026-12-12",
-    "lokalita": "OVOCNÉ SADY - IVÁNSKA CESTA (Ružinov)",
-    "lat": 48.174789591095,
-    "lng": 17.199328988826,
-    "farba": "green"
-  },
   "bazos_198520932": {
     "id": "bazos_198520932",
     "zdroj": "Bazoš",
@@ -307,8 +235,8 @@
     "cena_povodna": "570 €",
     "spolu_cena": "570 €",
     "efektivna_cena": 570,
-    "datum_str": "18.12.2026",
-    "datum_iso": "2026-12-18",
+    "datum_str": "19.12.2026",
+    "datum_iso": "2026-12-19",
     "lokalita": "PSČ: 850 00",
     "lat": 48.123911,
     "lng": 17.11186,
@@ -479,7 +407,7 @@
     "efektivna_cena": null,
     "datum_str": "14.12.2026",
     "datum_iso": "2026-12-14",
-    "lokalita": "PSČ: 821 01 (Ružinov)",
+    "lokalita": "PSČ: 821 01",
     "lat": 48.1536448,
     "lng": 17.1566781,
     "farba": "orange"
@@ -633,8 +561,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "18.12.2026",
-    "datum_iso": "2026-12-18",
+    "datum_str": "19.12.2026",
+    "datum_iso": "2026-12-19",
     "lokalita": "Latorická (Podunajské Biskupice)",
     "lat": 48.135284449425,
     "lng": 17.211816423913,
@@ -865,8 +793,8 @@
     "cena_povodna": "520 €",
     "spolu_cena": "520 €",
     "efektivna_cena": 520,
-    "datum_str": "18.12.2026",
-    "datum_iso": "2026-12-18",
+    "datum_str": "19.12.2026",
+    "datum_iso": "2026-12-19",
     "lokalita": "1. Mája oproti hotel",
     "lat": 48.209711229625,
     "lng": 16.979656280605,
@@ -995,8 +923,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "18.12.2026",
-    "datum_iso": "2026-12-18",
+    "datum_str": "19.12.2026",
+    "datum_iso": "2026-12-19",
     "lokalita": "PSČ: 930 41 (Dúbravka)",
     "lat": 48.154892047,
     "lng": 17.120700574,
