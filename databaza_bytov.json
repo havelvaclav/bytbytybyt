@@ -344,10 +344,10 @@
     "efektivna_cena": 690,
     "datum_str": "14.12.2026",
     "datum_iso": "2026-12-14",
-    "lokalita": "PSČ: 811 08",
-    "lat": 48.1483597,
-    "lng": 17.1188807,
-    "farba": "orange",
+    "lokalita": "ŠKULTÉTYHO",
+    "lat": 48.161912794766,
+    "lng": 17.124210585432,
+    "farba": "green",
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
@@ -581,13 +581,7 @@
     "lokalita": "PSČ: 811 01 (Nové Mesto)",
     "lat": 48.1423729,
     "lng": 17.099143,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198139247/na-prenajom-2-izbovy-byt-bratislava-nove-mesto.php"
-      }
-    ]
+    "farba": "orange"
   },
   "bazos_198559059": {
     "id": "bazos_198559059",
@@ -834,13 +828,7 @@
     "lokalita": "Doležalova (Trnávka)",
     "lat": 48.169992154715,
     "lng": 17.161690104092,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198582743/prenajom-2-izbovy-bytdolezalova-ulbratislava-iitrnavka.php"
-      }
-    ]
+    "farba": "green"
   },
   "bazos_198577811": {
     "id": "bazos_198577811",
@@ -1014,13 +1002,7 @@
     "lokalita": "PSČ: 821 01 (Nové Mesto)",
     "lat": 48.1536448,
     "lng": 17.1566781,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198601722/prenajom-2-izbovy-byt-novostavba-cecinova-ulica-bratislava.php"
-      }
-    ]
+    "farba": "orange"
   },
   "bazos_198621397": {
     "id": "bazos_198621397",
