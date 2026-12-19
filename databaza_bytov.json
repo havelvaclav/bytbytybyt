@@ -235,8 +235,8 @@
     "cena_povodna": "570 €",
     "spolu_cena": "570 €",
     "efektivna_cena": 570,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
     "lokalita": "PSČ: 850 00",
     "lat": 48.123911,
     "lng": 17.11186,
@@ -561,8 +561,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
     "lokalita": "Latorická (Podunajské Biskupice)",
     "lat": 48.135284449425,
     "lng": 17.211816423913,
@@ -793,8 +793,8 @@
     "cena_povodna": "520 €",
     "spolu_cena": "520 €",
     "efektivna_cena": 520,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
     "lokalita": "1. Mája oproti hotel",
     "lat": 48.209711229625,
     "lng": 16.979656280605,
@@ -828,7 +828,13 @@
     "lokalita": "Doležalova (Trnávka)",
     "lat": 48.169992154715,
     "lng": 17.161690104092,
-    "farba": "green"
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198582743/prenajom-2-izbovy-bytdolezalova-ulbratislava-iitrnavka.php"
+      }
+    ]
   },
   "bazos_198577811": {
     "id": "bazos_198577811",
@@ -931,8 +937,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
     "lokalita": "PSČ: 930 41 (Dúbravka)",
     "lat": 48.154892047,
     "lng": 17.120700574,
@@ -1277,5 +1283,20 @@
         "odkaz": "https://reality.bazos.sk/inzerat/198658953/realitny-kancelaria-realadr-sro.php"
       }
     ]
+  },
+  "bazos_198672483": {
+    "id": "bazos_198672483",
+    "zdroj": "Bazoš",
+    "titulok": "2-izb. byt plne zariadený Nová ves 2225 | ALL IN | Wifi, veľ",
+    "odkaz": "https://reality.bazos.sk/inzerat/198672483/2-izb-byt-plne-zariadeny-nova-ves-2225-all-in-wifi-vel.php",
+    "cena_povodna": "650 €",
+    "spolu_cena": "650 €",
+    "efektivna_cena": 650,
+    "datum_str": "19.12.2026",
+    "datum_iso": "2026-12-19",
+    "lokalita": "Radničné",
+    "lat": 48.149844950516,
+    "lng": 17.171143933744,
+    "farba": "green"
   }
 }
