@@ -299,7 +299,7 @@
     "efektivna_cena": null,
     "datum_str": "14.12.2026",
     "datum_iso": "2026-12-14",
-    "lokalita": "PSČ: 821 01",
+    "lokalita": "PSČ: 821 01 (Ružinov)",
     "lat": 48.1536448,
     "lng": 17.1566781,
     "farba": "orange"
@@ -900,7 +900,13 @@
     "lokalita": "PSČ: 821 01 (Nové Mesto)",
     "lat": 48.1536448,
     "lng": 17.1566781,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198601722/prenajom-2-izbovy-byt-novostavba-cecinova-ulica-bratislava.php"
+      }
+    ]
   },
   "bazos_198621397": {
     "id": "bazos_198621397",
@@ -1190,5 +1196,20 @@
     "lat": 48.149844950516,
     "lng": 17.171143933744,
     "farba": "green"
+  },
+  "bazos_198676705": {
+    "id": "bazos_198676705",
+    "zdroj": "Bazoš",
+    "titulok": "3-izbový byt se záhradou, 2 parkování - Sekule",
+    "odkaz": "https://reality.bazos.sk/inzerat/198676705/3-izbovy-byt-se-zahradou-2-parkovani-sekule.php",
+    "cena_povodna": "600 €",
+    "spolu_cena": "600 €",
+    "efektivna_cena": 600,
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
+    "lokalita": "PSČ: 908 80",
+    "lat": 48.154892047,
+    "lng": 17.120700574,
+    "farba": "orange"
   }
 }
