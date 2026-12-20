@@ -473,7 +473,13 @@
     "lokalita": "PSČ: 811 01 (Nové Mesto)",
     "lat": 48.1423729,
     "lng": 17.099143,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198139247/na-prenajom-2-izbovy-byt-bratislava-nove-mesto.php"
+      }
+    ]
   },
   "bazos_198559059": {
     "id": "bazos_198559059",
@@ -672,7 +678,7 @@
     "efektivna_cena": null,
     "datum_str": "15.12.2026",
     "datum_iso": "2026-12-15",
-    "lokalita": "PSČ: 841 01 (Dúbravka)",
+    "lokalita": "PSČ: 841 01 (Karlova Ves)",
     "lat": 48.1845444,
     "lng": 17.0151322,
     "farba": "orange"
@@ -1096,7 +1102,7 @@
     "zdroj": "Bazoš",
     "titulok": "Ponúkam Krátkodobý prenájom",
     "odkaz": "https://reality.bazos.sk/inzerat/198665088/ponukam-kratkodoby-prenajom.php",
-    "cena_povodna": "55 €",
+    "cena_povodna": "40 €",
     "spolu_cena": null,
     "efektivna_cena": null,
     "datum_str": "19.12.2026",
@@ -1211,5 +1217,111 @@
     "lat": 48.154892047,
     "lng": 17.120700574,
     "farba": "orange"
+  },
+  "bazos_198693305": {
+    "id": "bazos_198693305",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198693305/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "499 €",
+    "spolu_cena": "499 €",
+    "efektivna_cena": 499,
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
+    "lokalita": "PSČ: 821 06 (Ružinov)",
+    "lat": 48.1251898,
+    "lng": 17.2111499,
+    "farba": "orange"
+  },
+  "bazos_198692959": {
+    "id": "bazos_198692959",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom byty 1iz. Pluhová ul. Bratislava III - Nové Mesto,",
+    "odkaz": "https://reality.bazos.sk/inzerat/198692959/prenajom-byty-1iz-pluhova-ul-bratislava-iii-nove-mesto.php",
+    "cena_povodna": "560 €",
+    "spolu_cena": "560 €",
+    "efektivna_cena": 560,
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
+    "lokalita": "PSČ: 831 03 (Nové Mesto)",
+    "lat": 48.1649786,
+    "lng": 17.1309307,
+    "farba": "orange"
+  },
+  "bazos_198692886": {
+    "id": "bazos_198692886",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198692886/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "620 €",
+    "spolu_cena": "620 €",
+    "efektivna_cena": 620,
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
+    "lokalita": "PSČ: 831 02 (Ružinov)",
+    "lat": 48.1754087,
+    "lng": 17.1158206,
+    "farba": "orange"
+  },
+  "bazos_198691551": {
+    "id": "bazos_198691551",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198691551/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "697 €",
+    "spolu_cena": "697 €",
+    "efektivna_cena": 697,
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
+    "lokalita": "PSČ: 811 01 (Ružinov)",
+    "lat": 48.1423729,
+    "lng": 17.099143,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198691497/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198691435": {
+    "id": "bazos_198691435",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198691435/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "570 €",
+    "spolu_cena": "570 €",
+    "efektivna_cena": 570,
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
+    "lokalita": "PSČ: 851 01 (Ružinov)",
+    "lat": 48.1181093,
+    "lng": 17.1069707,
+    "farba": "orange"
+  },
+  "bazos_198690999": {
+    "id": "bazos_198690999",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198690999/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "650 €",
+    "spolu_cena": "650 €",
+    "efektivna_cena": 650,
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
+    "lokalita": "PSČ: 851 01 (Ružinov)",
+    "lat": 48.1181093,
+    "lng": 17.1069707,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198690790/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198690451/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
   }
 }
