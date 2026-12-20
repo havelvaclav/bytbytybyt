@@ -20,21 +20,6 @@
       }
     ]
   },
-  "bazos_197925039": {
-    "id": "bazos_197925039",
-    "zdroj": "Bazoš",
-    "titulok": "BABONY TRE  - 3-izbový byt s veľkou loggiou  Bratislava – Ka",
-    "odkaz": "https://reality.bazos.sk/inzerat/197925039/babony-tre-3-izbovy-byt-s-velkou-loggiou-bratislava-ka.php",
-    "cena_povodna": "640 €",
-    "spolu_cena": "640 €",
-    "efektivna_cena": 640,
-    "datum_str": "13.12.2026",
-    "datum_iso": "2026-12-13",
-    "lokalita": "PSČ: 841 04 (Ružinov)",
-    "lat": 48.1502245,
-    "lng": 17.0621226,
-    "farba": "orange"
-  },
   "bazos_198297827": {
     "id": "bazos_198297827",
     "zdroj": "Bazoš",
@@ -113,21 +98,6 @@
     "lng": 17.1566781,
     "farba": "orange"
   },
-  "bazos_198348076": {
-    "id": "bazos_198348076",
-    "zdroj": "Bazoš",
-    "titulok": "Prenájom 1 izbový byt, Jankolova-Petržalka",
-    "odkaz": "https://reality.bazos.sk/inzerat/198348076/prenajom-1-izbovy-byt-jankolova-petrzalka.php",
-    "cena_povodna": "600 €",
-    "spolu_cena": "600 €",
-    "efektivna_cena": 600,
-    "datum_str": "13.12.2026",
-    "datum_iso": "2026-12-13",
-    "lokalita": "Hriňovská (Staré Mesto)",
-    "lat": 48.156806711153,
-    "lng": 17.083299366662,
-    "farba": "green"
-  },
   "bazos_198444940": {
     "id": "bazos_198444940",
     "zdroj": "Bazoš",
@@ -146,84 +116,6 @@
       {
         "zdroj": "Bazoš",
         "odkaz": "https://reality.bazos.sk/inzerat/198444940/hladam-prenajom.php"
-      }
-    ]
-  },
-  "bazos_198489285": {
-    "id": "bazos_198489285",
-    "zdroj": "Bazoš",
-    "titulok": "Realitná kancelária Realadr s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198489285/realitna-kancelaria-realadr-sro.php",
-    "cena_povodna": "589 €",
-    "spolu_cena": "589 €",
-    "efektivna_cena": 589,
-    "datum_str": "13.12.2026",
-    "datum_iso": "2026-12-13",
-    "lokalita": "PSČ: 851 02 (Ružinov)",
-    "lat": 48.115408,
-    "lng": 17.1170814,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198475128/realitna-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198478746": {
-    "id": "bazos_198478746",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198478746/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "499 €",
-    "spolu_cena": "499 €",
-    "efektivna_cena": 499,
-    "datum_str": "13.12.2026",
-    "datum_iso": "2026-12-13",
-    "lokalita": "Benadická (Petržalka)",
-    "lat": 48.099342911534,
-    "lng": 17.107849731528,
-    "farba": "green"
-  },
-  "bazos_198478417": {
-    "id": "bazos_198478417",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198478417/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "649 €",
-    "spolu_cena": "649 €",
-    "efektivna_cena": 649,
-    "datum_str": "13.12.2026",
-    "datum_iso": "2026-12-13",
-    "lokalita": "Benadická (Petržalka)",
-    "lat": 48.099342911534,
-    "lng": 17.107849731528,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198475166/realitna-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198474666": {
-    "id": "bazos_198474666",
-    "zdroj": "Bazoš",
-    "titulok": "Realitná kancelária Realadr s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198474666/realitna-kancelaria-realadr-sro.php",
-    "cena_povodna": "620 €",
-    "spolu_cena": "620 €",
-    "efektivna_cena": 620,
-    "datum_str": "13.12.2026",
-    "datum_iso": "2026-12-13",
-    "lokalita": "Komárnická (Ružinov)",
-    "lat": 48.158130107393,
-    "lng": 17.158832337932,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198474666/realitna-kancelaria-realadr-sro.php"
       }
     ]
   },
