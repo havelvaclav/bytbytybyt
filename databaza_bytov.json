@@ -466,7 +466,7 @@
     "efektivna_cena": null,
     "datum_str": "15.12.2026",
     "datum_iso": "2026-12-15",
-    "lokalita": "PSČ: 841 01 (Karlova Ves)",
+    "lokalita": "PSČ: 841 01 (Dúbravka)",
     "lat": 48.1845444,
     "lng": 17.0151322,
     "farba": "orange"
@@ -643,7 +643,13 @@
     "lokalita": "PSČ: 831 02 (Nové Mesto)",
     "lat": 48.1754087,
     "lng": 17.1158206,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198614964/ponukame-na-prenajom-pekny-utulny-1-izbovy-byt-vo-vyhladava.php"
+      }
+    ]
   },
   "bazos_198605808": {
     "id": "bazos_198605808",
@@ -715,7 +721,13 @@
     "lokalita": "Podunajska",
     "lat": 48.142011255873,
     "lng": 17.197877395328,
-    "farba": "green"
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198621397/podunajska-ul-novy-mensi-byt-pre-1-osobu.php"
+      }
+    ]
   },
   "bazos_198633459": {
     "id": "bazos_198633459",
@@ -730,7 +742,13 @@
     "lokalita": "PSČ: 841 02 (Dúbravka)",
     "lat": 48.1949026,
     "lng": 17.0334999,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198633459/axis-real-moderny-2i-byt-lodzia-garaz-tammi-dubravka.php"
+      }
+    ]
   },
   "bazos_198633447": {
     "id": "bazos_198633447",
@@ -1016,10 +1034,10 @@
     "efektivna_cena": 499,
     "datum_str": "20.12.2026",
     "datum_iso": "2026-12-20",
-    "lokalita": "PSČ: 821 06 (Ružinov)",
-    "lat": 48.1251898,
-    "lng": 17.2111499,
-    "farba": "orange"
+    "lokalita": "Mierová (Ružinov)",
+    "lat": 48.1491552,
+    "lng": 17.1608078,
+    "farba": "green"
   },
   "bazos_198692959": {
     "id": "bazos_198692959",
@@ -1046,10 +1064,10 @@
     "efektivna_cena": 620,
     "datum_str": "20.12.2026",
     "datum_iso": "2026-12-20",
-    "lokalita": "PSČ: 831 02 (Ružinov)",
-    "lat": 48.1754087,
-    "lng": 17.1158206,
-    "farba": "orange"
+    "lokalita": "Mierová (Ružinov)",
+    "lat": 48.1491552,
+    "lng": 17.1608078,
+    "farba": "green"
   },
   "bazos_198691551": {
     "id": "bazos_198691551",
@@ -1082,10 +1100,10 @@
     "efektivna_cena": 570,
     "datum_str": "20.12.2026",
     "datum_iso": "2026-12-20",
-    "lokalita": "PSČ: 851 01 (Ružinov)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange"
+    "lokalita": "Mierová (Ružinov)",
+    "lat": 48.1491552,
+    "lng": 17.1608078,
+    "farba": "green"
   },
   "bazos_198690999": {
     "id": "bazos_198690999",
@@ -1111,5 +1129,105 @@
         "odkaz": "https://reality.bazos.sk/inzerat/198690451/realitny-kancelaria-realadr-sro.php"
       }
     ]
+  },
+  "bazos_198722605": {
+    "id": "bazos_198722605",
+    "zdroj": "Bazoš",
+    "titulok": "Izba pre chlapa | Bratislava",
+    "odkaz": "https://reality.bazos.sk/inzerat/198722605/izba-pre-chlapa-bratislava.php",
+    "cena_povodna": "330 €",
+    "spolu_cena": "330 €",
+    "efektivna_cena": 330,
+    "datum_str": "21.12.2026",
+    "datum_iso": "2026-12-21",
+    "lokalita": "Galvaniho (Ružinov)",
+    "lat": 48.1657107,
+    "lng": 17.1775226,
+    "farba": "green"
+  },
+  "bazos_198721588": {
+    "id": "bazos_198721588",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198721588/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "653 €",
+    "spolu_cena": "653 €",
+    "efektivna_cena": 653,
+    "datum_str": "21.12.2026",
+    "datum_iso": "2026-12-21",
+    "lokalita": "Mierová (Ružinov)",
+    "lat": 48.1491552,
+    "lng": 17.1608078,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198690999/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198690451/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198718682": {
+    "id": "bazos_198718682",
+    "zdroj": "Bazoš",
+    "titulok": "WFG | NA PRENÁJOM kompletne zrekonštruovaný a zariadený 1-iz",
+    "odkaz": "https://reality.bazos.sk/inzerat/198718682/wfg-na-prenajom-kompletne-zrekonstruovany-a-zariadeny-1-iz.php",
+    "cena_povodna": "560 €",
+    "spolu_cena": "560 €",
+    "efektivna_cena": 560,
+    "datum_str": "21.12.2026",
+    "datum_iso": "2026-12-21",
+    "lokalita": "PSČ: 851 01 (Karlova Ves)",
+    "lat": 48.1181093,
+    "lng": 17.1069707,
+    "farba": "orange"
+  },
+  "bazos_198717221": {
+    "id": "bazos_198717221",
+    "zdroj": "Bazoš",
+    "titulok": "HOT NEWS - KOLOSEO - 2 izb. byt s parkingom v cene.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198717221/hot-news-2-izbovy-byt-s-parkingom-v-byt-komplexe-koloseo.php",
+    "cena_povodna": "640 €",
+    "spolu_cena": "640 €",
+    "efektivna_cena": 640,
+    "datum_str": "21.12.2026",
+    "datum_iso": "2026-12-21",
+    "lokalita": "PSČ: 830 00",
+    "lat": 48.1896401,
+    "lng": 17.1228167,
+    "farba": "orange"
+  },
+  "bazos_198716515": {
+    "id": "bazos_198716515",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom 2 izbový byt NOVOSTAVBA Čečinová ulica, Bratislava",
+    "odkaz": "https://reality.bazos.sk/inzerat/198716515/prenajom-2-izbovy-byt-novostavba-cecinova-ulica-bratislava.php",
+    "cena_povodna": "530 €",
+    "spolu_cena": "530 €",
+    "efektivna_cena": 530,
+    "datum_str": "21.12.2026",
+    "datum_iso": "2026-12-21",
+    "lokalita": "PSČ: 821 01 (Petržalka)",
+    "lat": 48.1536448,
+    "lng": 17.1566781,
+    "farba": "orange"
+  },
+  "bazos_198691497": {
+    "id": "bazos_198691497",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198691497/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "699 €",
+    "spolu_cena": "699 €",
+    "efektivna_cena": 699,
+    "datum_str": "20.12.2026",
+    "datum_iso": "2026-12-20",
+    "lokalita": "Mierová (Ružinov)",
+    "lat": 48.1491552,
+    "lng": 17.1608078,
+    "farba": "green"
   }
 }
