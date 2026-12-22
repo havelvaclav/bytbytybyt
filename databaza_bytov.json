@@ -23,7 +23,7 @@
   "bazos_198305411": {
     "id": "bazos_198305411",
     "zdroj": "Bazoš",
-    "titulok": "Na prenájom garzónka s loggiou – Šustekova, Petrzalka",
+    "titulok": "Na prenájom garzónka s loggiou - REZERVOVANE",
     "odkaz": "https://reality.bazos.sk/inzerat/198305411/na-prenajom-garzonka-s-loggiou-sustekova-petrzalka.php",
     "cena_povodna": "600 €",
     "spolu_cena": "600 €",
@@ -411,16 +411,10 @@
     "efektivna_cena": 680,
     "datum_str": "18.12.2026",
     "datum_iso": "2026-12-18",
-    "lokalita": "PSČ: 841 02 (Dúbravka)",
+    "lokalita": "PSČ: 841 02 (Nové Mesto)",
     "lat": 48.1949026,
     "lng": 17.0334999,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198633459/axis-real-moderny-2i-byt-lodzia-garaz-tammi-dubravka.php"
-      }
-    ]
+    "farba": "orange"
   },
   "bazos_198633447": {
     "id": "bazos_198633447",
@@ -715,10 +709,10 @@
     "efektivna_cena": 620,
     "datum_str": "20.12.2026",
     "datum_iso": "2026-12-20",
-    "lokalita": "Mierová (Ružinov)",
-    "lat": 48.1491552,
-    "lng": 17.1608078,
-    "farba": "green"
+    "lokalita": "PSČ: 831 02 (Kramáre)",
+    "lat": 48.1754087,
+    "lng": 17.1158206,
+    "farba": "orange"
   },
   "bazos_198691551": {
     "id": "bazos_198691551",
@@ -806,10 +800,10 @@
     "efektivna_cena": 653,
     "datum_str": "21.12.2026",
     "datum_iso": "2026-12-21",
-    "lokalita": "Mierová (Ružinov)",
-    "lat": 48.1491552,
-    "lng": 17.1608078,
-    "farba": "green",
+    "lokalita": "PSČ: 831 02 (Kramáre)",
+    "lat": 48.1754087,
+    "lng": 17.1158206,
+    "farba": "orange",
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
@@ -876,10 +870,10 @@
     "efektivna_cena": 699,
     "datum_str": "20.12.2026",
     "datum_iso": "2026-12-20",
-    "lokalita": "Mierová (Ružinov)",
-    "lat": 48.1491552,
-    "lng": 17.1608078,
-    "farba": "green"
+    "lokalita": "PSČ: 851 02 (Kramáre)",
+    "lat": 48.115408,
+    "lng": 17.1170814,
+    "farba": "orange"
   },
   "bazos_198733155": {
     "id": "bazos_198733155",
@@ -924,6 +918,27 @@
     "lokalita": "PSČ: 851 01",
     "lat": 48.1181093,
     "lng": 17.1069707,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198735219/hladam-prenajom-bytu.php"
+      }
+    ]
+  },
+  "bazos_198752899": {
+    "id": "bazos_198752899",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198752899/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "499 €",
+    "spolu_cena": "499 €",
+    "efektivna_cena": 499,
+    "datum_str": "22.12.2026",
+    "datum_iso": "2026-12-22",
+    "lokalita": "PSČ: 821 07 (Kramáre)",
+    "lat": 48.1453315,
+    "lng": 17.2073352,
     "farba": "orange"
   }
 }
