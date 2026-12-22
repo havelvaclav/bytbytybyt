@@ -807,10 +807,6 @@
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198690999/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
         "odkaz": "https://reality.bazos.sk/inzerat/198690451/realitny-kancelaria-realadr-sro.php"
       }
     ]
@@ -939,6 +935,21 @@
     "lokalita": "PSČ: 821 07 (Kramáre)",
     "lat": 48.1453315,
     "lng": 17.2073352,
+    "farba": "orange"
+  },
+  "bazos_198755030": {
+    "id": "bazos_198755030",
+    "zdroj": "Bazoš",
+    "titulok": "Krátkodobý prenájom 1-izbového bytu so spacím kútom",
+    "odkaz": "https://reality.bazos.sk/inzerat/198755030/kratkodoby-prenajom-1-izboveho-bytu-so-spacim-kutom.php",
+    "cena_povodna": "550 €",
+    "spolu_cena": "550 €",
+    "efektivna_cena": 550,
+    "datum_str": "22.12.2026",
+    "datum_iso": "2026-12-22",
+    "lokalita": "PSČ: 841 07 (Bory)",
+    "lat": 48.207205,
+    "lng": 16.9747093,
     "farba": "orange"
   }
 }
