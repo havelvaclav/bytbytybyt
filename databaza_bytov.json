@@ -20,27 +20,6 @@
       }
     ]
   },
-  "bazos_198305411": {
-    "id": "bazos_198305411",
-    "zdroj": "Bazoš",
-    "titulok": "Na prenájom garzónka s loggiou - REZERVOVANE",
-    "odkaz": "https://reality.bazos.sk/inzerat/198305411/na-prenajom-garzonka-s-loggiou-sustekova-petrzalka.php",
-    "cena_povodna": "600 €",
-    "spolu_cena": "600 €",
-    "efektivna_cena": 600,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
-    "lokalita": "PSČ: 851 04",
-    "lat": 48.1273452,
-    "lng": 17.1278204,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198305411/na-prenajom-garzonka-s-loggiou-sustekova-petrzalka.php"
-      }
-    ]
-  },
   "bazos_198333617": {
     "id": "bazos_198333617",
     "zdroj": "Bazoš",
@@ -151,141 +130,12 @@
     "cena_povodna": "520 €",
     "spolu_cena": "520 €",
     "efektivna_cena": 520,
-    "datum_str": "22.12.2026",
-    "datum_iso": "2026-12-22",
+    "datum_str": "23.12.2026",
+    "datum_iso": "2026-12-23",
     "lokalita": "1. Mája oproti hotel",
     "lat": 48.209711229625,
     "lng": 16.979656280605,
     "farba": "green"
-  },
-  "bazos_198587985": {
-    "id": "bazos_198587985",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198587985/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "620 €",
-    "spolu_cena": "620 €",
-    "efektivna_cena": 620,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
-    "lokalita": "PODUNAJSKÁ",
-    "lat": 48.142011255873,
-    "lng": 17.197877395328,
-    "farba": "green"
-  },
-  "bazos_198582743": {
-    "id": "bazos_198582743",
-    "zdroj": "Bazoš",
-    "titulok": "PRENÁJOM 2-izbový byt,Doležalova ul.,Bratislava II–Trnávka",
-    "odkaz": "https://reality.bazos.sk/inzerat/198582743/prenajom-2-izbovy-bytdolezalova-ulbratislava-iitrnavka.php",
-    "cena_povodna": "513 €",
-    "spolu_cena": "513 €",
-    "efektivna_cena": 513,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
-    "lokalita": "Doležalova (Trnávka)",
-    "lat": 48.169992154715,
-    "lng": 17.161690104092,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198582743/prenajom-2-izbovy-bytdolezalova-ulbratislava-iitrnavka.php"
-      }
-    ]
-  },
-  "bazos_198577811": {
-    "id": "bazos_198577811",
-    "zdroj": "Bazoš",
-    "titulok": "Prenájom priestranného 1 iz.bytu v Eurovei - PANORAMA CITY",
-    "odkaz": "https://reality.bazos.sk/inzerat/198577811/prenajom-priestranneho-1-izbytu-v-eurovei-panorama-city.php",
-    "cena_povodna": "700 €",
-    "spolu_cena": "700 €",
-    "efektivna_cena": 700,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
-    "lokalita": "Garsónka (Staré Mesto)",
-    "lat": 48.15039,
-    "lng": 17.09002,
-    "farba": "green"
-  },
-  "bazos_198576024": {
-    "id": "bazos_198576024",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198576024/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "653 €",
-    "spolu_cena": "653 €",
-    "efektivna_cena": 653,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
-    "lokalita": "PODUNAJSKÁ",
-    "lat": 48.142011255873,
-    "lng": 17.197877395328,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198574935/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198574373/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198574935/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198574373/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198575469": {
-    "id": "bazos_198575469",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198575469/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "570 €",
-    "spolu_cena": "570 €",
-    "efektivna_cena": 570,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
-    "lokalita": "PODUNAJSKÁ",
-    "lat": 48.142011255873,
-    "lng": 17.197877395328,
-    "farba": "green"
-  },
-  "bazos_198575163": {
-    "id": "bazos_198575163",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198575163/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "699 €",
-    "spolu_cena": "699 €",
-    "efektivna_cena": 699,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
-    "lokalita": "PSČ: 851 01 (Karlova Ves)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange"
-  },
-  "bazos_198570777": {
-    "id": "bazos_198570777",
-    "zdroj": "Bazoš",
-    "titulok": "Prenájom kancelárie / 23 m2 / po rek. v Hoteli Bratislava",
-    "odkaz": "https://reality.bazos.sk/inzerat/198570777/prenajom-kancelarie-23-m2-po-rek-v-hoteli-bratislava.php",
-    "cena_povodna": "390 €",
-    "spolu_cena": "390 €",
-    "efektivna_cena": 390,
-    "datum_str": "16.12.2026",
-    "datum_iso": "2026-12-16",
-    "lokalita": "PSČ: 821 03 (Ružinov)",
-    "lat": 48.1548806,
-    "lng": 17.1672305,
-    "farba": "orange"
   },
   "bazos_198616365": {
     "id": "bazos_198616365",
@@ -295,8 +145,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "22.12.2026",
-    "datum_iso": "2026-12-22",
+    "datum_str": "23.12.2026",
+    "datum_iso": "2026-12-23",
     "lokalita": "PSČ: 930 41 (Dúbravka)",
     "lat": 48.154892047,
     "lng": 17.120700574,
