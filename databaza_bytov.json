@@ -243,13 +243,7 @@
     "lokalita": "Podunajska",
     "lat": 48.142011255873,
     "lng": 17.197877395328,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198621397/podunajska-ul-novy-mensi-byt-pre-1-osobu.php"
-      }
-    ]
+    "farba": "green"
   },
   "bazos_198633459": {
     "id": "bazos_198633459",
@@ -408,10 +402,10 @@
     "efektivna_cena": 400,
     "datum_str": "19.12.2026",
     "datum_iso": "2026-12-19",
-    "lokalita": "ŠKULTÉTYHO",
-    "lat": 48.161912794766,
-    "lng": 17.124210585432,
-    "farba": "green"
+    "lokalita": "PSČ: 811 08 (Staré Mesto)",
+    "lat": 48.1483597,
+    "lng": 17.1188807,
+    "farba": "orange"
   },
   "bazos_198663283": {
     "id": "bazos_198663283",
@@ -801,5 +795,77 @@
     "lat": 48.207205,
     "lng": 16.9747093,
     "farba": "orange"
+  },
+  "bazos_198780108": {
+    "id": "bazos_198780108",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198780108/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "620 €",
+    "spolu_cena": "620 €",
+    "efektivna_cena": 620,
+    "datum_str": "23.12.2026",
+    "datum_iso": "2026-12-23",
+    "lokalita": "PSČ: 831 02 (Nové Mesto)",
+    "lat": 48.1754087,
+    "lng": 17.1158206,
+    "farba": "orange"
+  },
+  "bazos_198779937": {
+    "id": "bazos_198779937",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198779937/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "649 €",
+    "spolu_cena": "649 €",
+    "efektivna_cena": 649,
+    "datum_str": "23.12.2026",
+    "datum_iso": "2026-12-23",
+    "lokalita": "PSČ: 831 01 (Nové Mesto)",
+    "lat": 48.1698869,
+    "lng": 17.1082667,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198778735/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198779726": {
+    "id": "bazos_198779726",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198779726/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "699 €",
+    "spolu_cena": "699 €",
+    "efektivna_cena": 699,
+    "datum_str": "23.12.2026",
+    "datum_iso": "2026-12-23",
+    "lokalita": "PSČ: 851 01 (Nové Mesto)",
+    "lat": 48.1181093,
+    "lng": 17.1069707,
+    "farba": "orange"
+  },
+  "bazos_198780239": {
+    "id": "bazos_198780239",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "V texte",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "23.12.2026",
+    "datum_iso": "2026-12-23",
+    "lokalita": "PSČ: 831 01 (Nové Mesto)",
+    "lat": 48.1698869,
+    "lng": 17.1082667,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
   }
 }
