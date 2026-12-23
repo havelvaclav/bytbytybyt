@@ -401,17 +401,17 @@
   "bazos_198665088": {
     "id": "bazos_198665088",
     "zdroj": "Bazoš",
-    "titulok": "Ponúkam Krátkodobý prenájom",
+    "titulok": "Ponúkam prenájom",
     "odkaz": "https://reality.bazos.sk/inzerat/198665088/ponukam-kratkodoby-prenajom.php",
-    "cena_povodna": "40 €",
-    "spolu_cena": null,
-    "efektivna_cena": null,
+    "cena_povodna": "400 €",
+    "spolu_cena": "400 €",
+    "efektivna_cena": 400,
     "datum_str": "19.12.2026",
     "datum_iso": "2026-12-19",
-    "lokalita": "PSČ: 811 08",
-    "lat": 48.1483597,
-    "lng": 17.1188807,
-    "farba": "orange"
+    "lokalita": "ŠKULTÉTYHO",
+    "lat": 48.161912794766,
+    "lng": 17.124210585432,
+    "farba": "green"
   },
   "bazos_198663283": {
     "id": "bazos_198663283",
