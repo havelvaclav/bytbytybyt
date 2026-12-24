@@ -738,5 +738,20 @@
         "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php"
       }
     ]
+  },
+  "bazos_198797199": {
+    "id": "bazos_198797199",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom 3-izbového bytu s veľkou loggiou – Bratislava, Karl",
+    "odkaz": "https://reality.bazos.sk/inzerat/198797199/prenajom-3-izboveho-bytu-s-velkou-loggiou-bratislava-karl.php",
+    "cena_povodna": "640 €",
+    "spolu_cena": "640 €",
+    "efektivna_cena": 640,
+    "datum_str": "24.12.2026",
+    "datum_iso": "2026-12-24",
+    "lokalita": "PSČ: 841 04",
+    "lat": 48.1502245,
+    "lng": 17.0621226,
+    "farba": "orange"
   }
 }
