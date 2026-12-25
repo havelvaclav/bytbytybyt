@@ -536,7 +536,7 @@
     "efektivna_cena": 620,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 831 02 (Nové Mesto)",
+    "lokalita": "PSČ: 831 02 (Karlova Ves)",
     "lat": 48.1754087,
     "lng": 17.1158206,
     "farba": "orange"
@@ -551,7 +551,7 @@
     "efektivna_cena": 649,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 831 01 (Nové Mesto)",
+    "lokalita": "PSČ: 831 01 (Karlova Ves)",
     "lat": 48.1698869,
     "lng": 17.1082667,
     "farba": "orange",
@@ -572,7 +572,7 @@
     "efektivna_cena": 699,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 851 01 (Nové Mesto)",
+    "lokalita": "PSČ: 851 01 (Karlova Ves)",
     "lat": 48.1181093,
     "lng": 17.1069707,
     "farba": "orange"
@@ -587,7 +587,7 @@
     "efektivna_cena": null,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 831 01 (Nové Mesto)",
+    "lokalita": "PSČ: 831 01 (Karlova Ves)",
     "lat": 48.1698869,
     "lng": 17.1082667,
     "farba": "orange",
@@ -612,5 +612,20 @@
     "lat": 48.1502245,
     "lng": 17.0621226,
     "farba": "orange"
+  },
+  "bazos_198812545": {
+    "id": "bazos_198812545",
+    "zdroj": "Bazoš",
+    "titulok": "AVENUE | slnečný a priestranný 2i byt v ideálnej lokalite pr",
+    "odkaz": "https://reality.bazos.sk/inzerat/198812545/avenue-slnecny-a-priestranny-2i-byt-v-idealnej-lokalite-pr.php",
+    "cena_povodna": "550 €",
+    "spolu_cena": "550 €",
+    "efektivna_cena": 550,
+    "datum_str": "25.12.2026",
+    "datum_iso": "2026-12-25",
+    "lokalita": "Továrenská (Staré Mesto)",
+    "lat": 48.145367063381,
+    "lng": 17.126505039591,
+    "farba": "green"
   }
 }
