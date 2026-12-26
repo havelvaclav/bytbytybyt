@@ -445,10 +445,10 @@
     "efektivna_cena": 699,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 851 01 (Karlova Ves)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange"
+    "lokalita": "Kraskova (Nové Mesto)",
+    "lat": 48.161956365201,
+    "lng": 17.120833204908,
+    "farba": "green"
   },
   "bazos_198780239": {
     "id": "bazos_198780239",
@@ -460,10 +460,10 @@
     "efektivna_cena": null,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 831 01 (Karlova Ves)",
-    "lat": 48.1698869,
-    "lng": 17.1082667,
-    "farba": "orange",
+    "lokalita": "Kraskova (Nové Mesto)",
+    "lat": 48.161956365201,
+    "lng": 17.120833204908,
+    "farba": "green",
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
@@ -545,5 +545,45 @@
     "lat": 48.153438026964,
     "lng": 17.167137975914,
     "farba": "green"
+  },
+  "bazos_198840205": {
+    "id": "bazos_198840205",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198840205/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "549 €",
+    "spolu_cena": "549 €",
+    "efektivna_cena": 549,
+    "datum_str": "26.12.2026",
+    "datum_iso": "2026-12-26",
+    "lokalita": "PSČ: 831 02 (Rača)",
+    "lat": 48.1754087,
+    "lng": 17.1158206,
+    "farba": "orange"
+  },
+  "bazos_198839945": {
+    "id": "bazos_198839945",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198839945/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "650 €",
+    "spolu_cena": "650 €",
+    "efektivna_cena": 650,
+    "datum_str": "26.12.2026",
+    "datum_iso": "2026-12-26",
+    "lokalita": "Kraskova (Nové Mesto)",
+    "lat": 48.161956365201,
+    "lng": 17.120833204908,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198834483/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198834327/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
   }
 }
