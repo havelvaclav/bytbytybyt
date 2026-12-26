@@ -530,5 +530,20 @@
     "lat": 48.15039,
     "lng": 17.09002,
     "farba": "green"
+  },
+  "bazos_198825039": {
+    "id": "bazos_198825039",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom kanc. (23 m2), Seberíniho ul., Hotel Bratislava",
+    "odkaz": "https://reality.bazos.sk/inzerat/198825039/prenajom-kanc-23-m2-seberiniho-ul-hotel-bratislava.php",
+    "cena_povodna": "390 €",
+    "spolu_cena": "390 €",
+    "efektivna_cena": 390,
+    "datum_str": "26.12.2026",
+    "datum_iso": "2026-12-26",
+    "lokalita": "Seberíniho (Ružinov)",
+    "lat": 48.153438026964,
+    "lng": 17.167137975914,
+    "farba": "green"
   }
 }
