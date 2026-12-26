@@ -79,8 +79,8 @@
     "cena_povodna": "520 €",
     "spolu_cena": "520 €",
     "efektivna_cena": 520,
-    "datum_str": "25.12.2026",
-    "datum_iso": "2026-12-25",
+    "datum_str": "26.12.2026",
+    "datum_iso": "2026-12-26",
     "lokalita": "1. Mája oproti hotel",
     "lat": 48.209711229625,
     "lng": 16.979656280605,
@@ -100,133 +100,6 @@
     "lat": 48.154892047,
     "lng": 17.120700574,
     "farba": "orange"
-  },
-  "bazos_198658953": {
-    "id": "bazos_198658953",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198658953/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "698 €",
-    "spolu_cena": "698 €",
-    "efektivna_cena": 698,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
-    "lokalita": "PODUNAJSKÁ",
-    "lat": 48.142011255873,
-    "lng": 17.197877395328,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198575163/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198665088": {
-    "id": "bazos_198665088",
-    "zdroj": "Bazoš",
-    "titulok": "Ponúkam prenájom",
-    "odkaz": "https://reality.bazos.sk/inzerat/198665088/ponukam-kratkodoby-prenajom.php",
-    "cena_povodna": "400 €",
-    "spolu_cena": "400 €",
-    "efektivna_cena": 400,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
-    "lokalita": "PSČ: 811 08 (Staré Mesto)",
-    "lat": 48.1483597,
-    "lng": 17.1188807,
-    "farba": "orange"
-  },
-  "bazos_198663283": {
-    "id": "bazos_198663283",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198663283/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "620 €",
-    "spolu_cena": "620 €",
-    "efektivna_cena": 620,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
-    "lokalita": "PSČ: 831 02 (Rača)",
-    "lat": 48.1754087,
-    "lng": 17.1158206,
-    "farba": "orange"
-  },
-  "bazos_198662869": {
-    "id": "bazos_198662869",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198662869/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "649 €",
-    "spolu_cena": "649 €",
-    "efektivna_cena": 649,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
-    "lokalita": "PSČ: 831 02 (Rača)",
-    "lat": 48.1754087,
-    "lng": 17.1158206,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198660587/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198660026/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198662368": {
-    "id": "bazos_198662368",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198662368/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "570 €",
-    "spolu_cena": "570 €",
-    "efektivna_cena": 570,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
-    "lokalita": "PSČ: 851 01 (Rača)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange"
-  },
-  "bazos_198660448": {
-    "id": "bazos_198660448",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198660448/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "699 €",
-    "spolu_cena": "699 €",
-    "efektivna_cena": 699,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
-    "lokalita": "PSČ: 851 01 (Rača)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198658953/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198672483": {
-    "id": "bazos_198672483",
-    "zdroj": "Bazoš",
-    "titulok": "2-izb. byt plne zariadený Nová ves 2225 | ALL IN | Wifi, veľ",
-    "odkaz": "https://reality.bazos.sk/inzerat/198672483/2-izb-byt-plne-zariadeny-nova-ves-2225-all-in-wifi-vel.php",
-    "cena_povodna": "650 €",
-    "spolu_cena": "650 €",
-    "efektivna_cena": 650,
-    "datum_str": "19.12.2026",
-    "datum_iso": "2026-12-19",
-    "lokalita": "Radničné",
-    "lat": 48.149844950516,
-    "lng": 17.171143933744,
-    "farba": "green"
   },
   "bazos_198676705": {
     "id": "bazos_198676705",
@@ -626,6 +499,36 @@
     "lokalita": "Továrenská (Staré Mesto)",
     "lat": 48.145367063381,
     "lng": 17.126505039591,
+    "farba": "green"
+  },
+  "bazos_198823145": {
+    "id": "bazos_198823145",
+    "zdroj": "Bazoš",
+    "titulok": "PRENÁJOM:1izb.byt,kompl.zar,klimatizácia,BAIII BEZ Provizie",
+    "odkaz": "https://reality.bazos.sk/inzerat/198823145/prenajom1izbbytkomplzarklimatizaciabaiii-bez-provizie.php",
+    "cena_povodna": "600 €",
+    "spolu_cena": "600 €",
+    "efektivna_cena": 600,
+    "datum_str": "25.12.2026",
+    "datum_iso": "2026-12-25",
+    "lokalita": "PSČ: 831 04",
+    "lat": 48.1712321,
+    "lng": 17.1499302,
+    "farba": "orange"
+  },
+  "bazos_198822523": {
+    "id": "bazos_198822523",
+    "zdroj": "Bazoš",
+    "titulok": "Na prenájom garsónka 20 m², Čmelíkova ul. Ružinov, od 27.01.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198822523/na-prenajom-garsonka-20-m-cmelikova-ul-ruzinov-od-2701.php",
+    "cena_povodna": "490 €",
+    "spolu_cena": "490 €",
+    "efektivna_cena": 490,
+    "datum_str": "25.12.2026",
+    "datum_iso": "2026-12-25",
+    "lokalita": "Čmelíkova (Staré Mesto)",
+    "lat": 48.15039,
+    "lng": 17.09002,
     "farba": "green"
   }
 }
