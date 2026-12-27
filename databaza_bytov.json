@@ -416,14 +416,40 @@
     "titulok": "Realitný kancelária REALADR s.r.o.",
     "odkaz": "https://reality.bazos.sk/inzerat/198840205/realitny-kancelaria-realadr-sro.php",
     "cena_povodna": "549 €",
-    "spolu_cena": "549 €",
-    "efektivna_cena": 549,
+    "spolu_cena": "700 €",
+    "efektivna_cena": 700,
     "datum_str": "26.12.2026",
     "datum_iso": "2026-12-26",
-    "lokalita": "PSČ: 831 02 (Rača)",
-    "lat": 48.1754087,
-    "lng": 17.1158206,
-    "farba": "orange"
+    "lokalita": "Bohrova (Petržalka)",
+    "lat": 48.129746313213,
+    "lng": 17.098232969227,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198839945/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198834483/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198834327/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198779726/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
   },
   "bazos_198839945": {
     "id": "bazos_198839945",
