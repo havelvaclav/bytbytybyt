@@ -162,10 +162,10 @@
     "efektivna_cena": 699,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "Kraskova (Nové Mesto)",
-    "lat": 48.161956365201,
-    "lng": 17.120833204908,
-    "farba": "green"
+    "lokalita": "PSČ: 851 01 (Kramáre)",
+    "lat": 48.1181093,
+    "lng": 17.1069707,
+    "farba": "orange"
   },
   "bazos_198780239": {
     "id": "bazos_198780239",
@@ -177,16 +177,10 @@
     "efektivna_cena": null,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "Kraskova (Nové Mesto)",
-    "lat": 48.161956365201,
-    "lng": 17.120833204908,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
+    "lokalita": "PSČ: 831 01 (Kramáre)",
+    "lat": 48.1698869,
+    "lng": 17.1082667,
+    "farba": "orange"
   },
   "bazos_198797199": {
     "id": "bazos_198797199",
@@ -258,7 +252,7 @@
     "efektivna_cena": 390,
     "datum_str": "26.12.2026",
     "datum_iso": "2026-12-26",
-    "lokalita": "Seberíniho (Ružinov)",
+    "lokalita": "Seberíniho",
     "lat": 48.153438026964,
     "lng": 17.167137975914,
     "farba": "green"
@@ -354,10 +348,10 @@
     "efektivna_cena": 549,
     "datum_str": "27.12.2026",
     "datum_iso": "2026-12-27",
-    "lokalita": "Medená (Staré Mesto)",
-    "lat": 48.141057874853,
-    "lng": 17.111925924629,
-    "farba": "green"
+    "lokalita": "PSČ: 831 01 (Kramáre)",
+    "lat": 48.1698869,
+    "lng": 17.1082667,
+    "farba": "orange"
   },
   "bazos_198865199": {
     "id": "bazos_198865199",
@@ -369,10 +363,10 @@
     "efektivna_cena": 653,
     "datum_str": "27.12.2026",
     "datum_iso": "2026-12-27",
-    "lokalita": "Kraskova (Nové Mesto)",
-    "lat": 48.161956365201,
-    "lng": 17.120833204908,
-    "farba": "green",
+    "lokalita": "PSČ: 831 01 (Kramáre)",
+    "lat": 48.1698869,
+    "lng": 17.1082667,
+    "farba": "orange",
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
@@ -381,6 +375,135 @@
       {
         "zdroj": "Bazoš",
         "odkaz": "https://reality.bazos.sk/inzerat/198834483/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198895794": {
+    "id": "bazos_198895794",
+    "zdroj": "Bazoš",
+    "titulok": "Izba pre jednu osoby BA Staré mesto",
+    "odkaz": "https://reality.bazos.sk/inzerat/198895794/izba-pre-jednu-osoby-ba-stare-mesto.php",
+    "cena_povodna": "420 €",
+    "spolu_cena": "420 €",
+    "efektivna_cena": 420,
+    "datum_str": "28.12.2026",
+    "datum_iso": "2026-12-28",
+    "lokalita": "historickom centre Bratislavy. Hlavné (Staré Mesto)",
+    "lat": 48.15039,
+    "lng": 17.09002,
+    "farba": "green"
+  },
+  "bazos_198895229": {
+    "id": "bazos_198895229",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom garzonky Vilova ul. Bratislava zaciatok Petržalky",
+    "odkaz": "https://reality.bazos.sk/inzerat/198895229/prenajom-garzonky-vilova-ul-bratislava-zaciatok-petrzalky.php",
+    "cena_povodna": "400 €",
+    "spolu_cena": "400 €",
+    "efektivna_cena": 400,
+    "datum_str": "28.12.2026",
+    "datum_iso": "2026-12-28",
+    "lokalita": "PSČ: 851 01 (Staré Mesto)",
+    "lat": 48.1181093,
+    "lng": 17.1069707,
+    "farba": "orange"
+  },
+  "bazos_198893412": {
+    "id": "bazos_198893412",
+    "zdroj": "Bazoš",
+    "titulok": "BOSEN | Praktický 1 izb.byt, Bez provízie, Skvelý výhľad, Pa",
+    "odkaz": "https://reality.bazos.sk/inzerat/198893412/bosen-skvely-1-izbbyt-bez-provizie-parking-balkon-kli.php",
+    "cena_povodna": "600 €",
+    "spolu_cena": "600 €",
+    "efektivna_cena": 600,
+    "datum_str": "28.12.2026",
+    "datum_iso": "2026-12-28",
+    "lokalita": "Agátová (Dúbravka)",
+    "lat": 48.195725911825,
+    "lng": 17.019392117424,
+    "farba": "green"
+  },
+  "bazos_198889853": {
+    "id": "bazos_198889853",
+    "zdroj": "Bazoš",
+    "titulok": "🌿Apartmán / Garsónka - Komfortné ubytovanie - Dúbravka",
+    "odkaz": "https://reality.bazos.sk/inzerat/198889853/apartman-garsonka-komfortne-ubytovanie-dubravka.php",
+    "cena_povodna": "V texte",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "28.12.2026",
+    "datum_iso": "2026-12-28",
+    "lokalita": "PSČ: 841 01 (Dúbravka)",
+    "lat": 48.1845444,
+    "lng": 17.0151322,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198889853/apartman-garsonka-komfortne-ubytovanie-dubravka.php"
+      }
+    ]
+  },
+  "bazos_198889206": {
+    "id": "bazos_198889206",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom 3i byt - Dúbravka Bratislava, loggia, klíma",
+    "odkaz": "https://reality.bazos.sk/inzerat/198889206/prenajom-3i-byt-dubravka-bratislava-loggia-klima.php",
+    "cena_povodna": "V texte",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "28.12.2026",
+    "datum_iso": "2026-12-28",
+    "lokalita": "PSČ: 841 01 (Dúbravka)",
+    "lat": 48.1845444,
+    "lng": 17.0151322,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198889206/prenajom-3i-byt-dubravka-bratislava-loggia-klima.php"
+      }
+    ]
+  },
+  "bazos_198889109": {
+    "id": "bazos_198889109",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom 2-izbový byt s terasou, parking, Bory, Bratislava",
+    "odkaz": "https://reality.bazos.sk/inzerat/198889109/prenajom-2-izbovy-byt-s-terasou-parking-bory-bratislava.php",
+    "cena_povodna": "V texte",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "28.12.2026",
+    "datum_iso": "2026-12-28",
+    "lokalita": "PSČ: 841 07 (Bory)",
+    "lat": 48.207205,
+    "lng": 16.9747093,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198889109/prenajom-2-izbovy-byt-s-terasou-parking-bory-bratislava.php"
+      }
+    ]
+  },
+  "bazos_198889035": {
+    "id": "bazos_198889035",
+    "zdroj": "Bazoš",
+    "titulok": "🏙️ Prenájom garsónky, Centrum, Obchodná ul., Bratislava 🏙️",
+    "odkaz": "https://reality.bazos.sk/inzerat/198889035/prenajom-garsonky-centrum-obchodna-ul-bratislava.php",
+    "cena_povodna": "V texte",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "28.12.2026",
+    "datum_iso": "2026-12-28",
+    "lokalita": "Obchodná",
+    "lat": 48.148083409897,
+    "lng": 17.111552376965,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198889035/prenajom-garsonky-centrum-obchodna-ul-bratislava.php"
       }
     ]
   }
