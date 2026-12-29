@@ -30,7 +30,7 @@
     "efektivna_cena": 650,
     "datum_str": "01.02.2027",
     "datum_iso": "2027-02-01",
-    "lokalita": "PSČ: 821 08",
+    "lokalita": "PSČ: 821 08 (Nivy)",
     "lat": 48.1582055,
     "lng": 17.1398196,
     "farba": "orange",
@@ -132,10 +132,10 @@
     "efektivna_cena": null,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 831 01 (Kramáre)",
-    "lat": 48.1698869,
-    "lng": 17.1082667,
-    "farba": "orange"
+    "lokalita": "Medená (Staré Mesto)",
+    "lat": 48.141057874853,
+    "lng": 17.111925924629,
+    "farba": "green"
   },
   "bazos_198797199": {
     "id": "bazos_198797199",
@@ -207,7 +207,7 @@
     "efektivna_cena": 390,
     "datum_str": "26.12.2026",
     "datum_iso": "2026-12-26",
-    "lokalita": "Seberíniho",
+    "lokalita": "Seberíniho (Ružinov)",
     "lat": 48.153438026964,
     "lng": 17.167137975914,
     "farba": "green"
@@ -283,9 +283,9 @@
     "zdroj": "Bazoš",
     "titulok": "Brstislava Old Town Ideal for one person 2-5/2027",
     "odkaz": "https://reality.bazos.sk/inzerat/198872550/brstislava-old-town-ideal-for-one-person-2-52027.php",
-    "cena_povodna": "700 €",
-    "spolu_cena": "700 €",
-    "efektivna_cena": 700,
+    "cena_povodna": "650 €",
+    "spolu_cena": "650 €",
+    "efektivna_cena": 650,
     "datum_str": "29.12.2026",
     "datum_iso": "2026-12-29",
     "lokalita": "PSČ: 811 06",
@@ -303,10 +303,10 @@
     "efektivna_cena": 549,
     "datum_str": "27.12.2026",
     "datum_iso": "2026-12-27",
-    "lokalita": "PSČ: 831 01 (Kramáre)",
-    "lat": 48.1698869,
-    "lng": 17.1082667,
-    "farba": "orange"
+    "lokalita": "Medená (Staré Mesto)",
+    "lat": 48.141057874853,
+    "lng": 17.111925924629,
+    "farba": "green"
   },
   "bazos_198865199": {
     "id": "bazos_198865199",
@@ -482,5 +482,81 @@
         "odkaz": "https://reality.bazos.sk/inzerat/198909380/prenajom-1-izbovy-byt-raca-rendez.php"
       }
     ]
+  },
+  "bazos_197870272": {
+    "id": "bazos_197870272",
+    "zdroj": "Bazoš",
+    "titulok": "Short rental - Ubytovanie Bratislava",
+    "odkaz": "https://reality.bazos.sk/inzerat/197870272/short-rental-ubytovanie-bratislava.php",
+    "cena_povodna": "55 €",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "29.12.2026",
+    "datum_iso": "2026-12-29",
+    "lokalita": "PSČ: 851 01 (Petržalka)",
+    "lat": 48.1181093,
+    "lng": 17.1069707,
+    "farba": "orange"
+  },
+  "bazos_198923710": {
+    "id": "bazos_198923710",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198923710/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "650 €",
+    "spolu_cena": "650 €",
+    "efektivna_cena": 650,
+    "datum_str": "29.12.2026",
+    "datum_iso": "2026-12-29",
+    "lokalita": "Medená (Staré Mesto)",
+    "lat": 48.141057874853,
+    "lng": 17.111925924629,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198923553/realitny-kancelaria-realadr-sro.php"
+      },
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198834483/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198923677": {
+    "id": "bazos_198923677",
+    "zdroj": "Bazoš",
+    "titulok": "Realitný kancelária REALADR s.r.o.",
+    "odkaz": "https://reality.bazos.sk/inzerat/198923677/realitny-kancelaria-realadr-sro.php",
+    "cena_povodna": "698 €",
+    "spolu_cena": "698 €",
+    "efektivna_cena": 698,
+    "datum_str": "29.12.2026",
+    "datum_iso": "2026-12-29",
+    "lokalita": "Medená (Staré Mesto)",
+    "lat": 48.141057874853,
+    "lng": 17.111925924629,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198779726/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
+  },
+  "bazos_198912794": {
+    "id": "bazos_198912794",
+    "zdroj": "Bazoš",
+    "titulok": "Exkluzívne Prenajmem zariadenú garsónku v Nových Zámkoch",
+    "odkaz": "https://reality.bazos.sk/inzerat/198912794/exkluzivne-prenajmem-zariadenu-garsonku-v-novych-zamkoch.php",
+    "cena_povodna": "320 €",
+    "spolu_cena": "320 €",
+    "efektivna_cena": 320,
+    "datum_str": "29.12.2026",
+    "datum_iso": "2026-12-29",
+    "lokalita": "PSČ: 940 02",
+    "lat": 48.152388204809,
+    "lng": 17.076725032113,
+    "farba": "orange"
   }
 }
