@@ -30,7 +30,7 @@
     "efektivna_cena": 650,
     "datum_str": "01.02.2027",
     "datum_iso": "2027-02-01",
-    "lokalita": "PSČ: 821 08 (Nivy)",
+    "lokalita": "PSČ: 821 08 (Petržalka)",
     "lat": 48.1582055,
     "lng": 17.1398196,
     "farba": "orange",
@@ -132,10 +132,16 @@
     "efektivna_cena": null,
     "datum_str": "23.12.2026",
     "datum_iso": "2026-12-23",
-    "lokalita": "Medená (Staré Mesto)",
-    "lat": 48.141057874853,
-    "lng": 17.111925924629,
-    "farba": "green"
+    "lokalita": "Kuklovská (Karlova Ves)",
+    "lat": 48.161839460482,
+    "lng": 17.044741913061,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
   },
   "bazos_198797199": {
     "id": "bazos_198797199",
@@ -303,9 +309,9 @@
     "efektivna_cena": 549,
     "datum_str": "27.12.2026",
     "datum_iso": "2026-12-27",
-    "lokalita": "Medená (Staré Mesto)",
-    "lat": 48.141057874853,
-    "lng": 17.111925924629,
+    "lokalita": "Kuklovská (Karlova Ves)",
+    "lat": 48.161839460482,
+    "lng": 17.044741913061,
     "farba": "green"
   },
   "bazos_198865199": {
@@ -358,7 +364,7 @@
     "efektivna_cena": 400,
     "datum_str": "28.12.2026",
     "datum_iso": "2026-12-28",
-    "lokalita": "PSČ: 851 01 (Staré Mesto)",
+    "lokalita": "PSČ: 851 01",
     "lat": 48.1181093,
     "lng": 17.1069707,
     "farba": "orange"
@@ -508,9 +514,9 @@
     "efektivna_cena": 650,
     "datum_str": "29.12.2026",
     "datum_iso": "2026-12-29",
-    "lokalita": "Medená (Staré Mesto)",
-    "lat": 48.141057874853,
-    "lng": 17.111925924629,
+    "lokalita": "Kuklovská (Karlova Ves)",
+    "lat": 48.161839460482,
+    "lng": 17.044741913061,
     "farba": "green",
     "dalsie_odkazy": [
       {
@@ -533,9 +539,9 @@
     "efektivna_cena": 698,
     "datum_str": "29.12.2026",
     "datum_iso": "2026-12-29",
-    "lokalita": "Medená (Staré Mesto)",
-    "lat": 48.141057874853,
-    "lng": 17.111925924629,
+    "lokalita": "Kuklovská (Karlova Ves)",
+    "lat": 48.161839460482,
+    "lng": 17.044741913061,
     "farba": "green",
     "dalsie_odkazy": [
       {
@@ -557,6 +563,21 @@
     "lokalita": "PSČ: 940 02",
     "lat": 48.152388204809,
     "lng": 17.076725032113,
+    "farba": "orange"
+  },
+  "bazos_198931477": {
+    "id": "bazos_198931477",
+    "zdroj": "Bazoš",
+    "titulok": "PRENÁJOM moderného 2 izbový tehlového bytu s balkónom",
+    "odkaz": "https://reality.bazos.sk/inzerat/198931477/prenajom-moderneho-2-izbovy-tehloveho-bytu-s-balkonom.php",
+    "cena_povodna": "680 €",
+    "spolu_cena": "680 €",
+    "efektivna_cena": 680,
+    "datum_str": "29.12.2026",
+    "datum_iso": "2026-12-29",
+    "lokalita": "PSČ: 930 41 (Dúbravka)",
+    "lat": 48.154892047,
+    "lng": 17.120700574,
     "farba": "orange"
   }
 }
