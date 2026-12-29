@@ -41,21 +41,6 @@
       }
     ]
   },
-  "bazos_198558346": {
-    "id": "bazos_198558346",
-    "zdroj": "Bazoš",
-    "titulok": "Na prenájom 2 izbový byt, 68 m2, Muškátová ul., Bratislava,",
-    "odkaz": "https://reality.bazos.sk/inzerat/198558346/na-prenajom-2-izbovy-byt-68-m2-muskatova-ul-bratislava.php",
-    "cena_povodna": "680 €",
-    "spolu_cena": "680 €",
-    "efektivna_cena": 680,
-    "datum_str": "22.12.2026",
-    "datum_iso": "2026-12-22",
-    "lokalita": "Latorická (Podunajské Biskupice)",
-    "lat": 48.135284449425,
-    "lng": 17.211816423913,
-    "farba": "green"
-  },
   "bazos_198572393": {
     "id": "bazos_198572393",
     "zdroj": "Bazoš",
@@ -64,8 +49,8 @@
     "cena_povodna": "490 €",
     "spolu_cena": "490 €",
     "efektivna_cena": 490,
-    "datum_str": "28.12.2026",
-    "datum_iso": "2026-12-28",
+    "datum_str": "29.12.2026",
+    "datum_iso": "2026-12-29",
     "lokalita": "1. Mája oproti hotel",
     "lat": 48.209711229625,
     "lng": 16.979656280605,
@@ -84,36 +69,6 @@
     "lokalita": "PSČ: 930 41 (Dúbravka)",
     "lat": 48.154892047,
     "lng": 17.120700574,
-    "farba": "orange"
-  },
-  "bazos_198752899": {
-    "id": "bazos_198752899",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198752899/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "499 €",
-    "spolu_cena": "499 €",
-    "efektivna_cena": 499,
-    "datum_str": "22.12.2026",
-    "datum_iso": "2026-12-22",
-    "lokalita": "PSČ: 821 07 (Kramáre)",
-    "lat": 48.1453315,
-    "lng": 17.2073352,
-    "farba": "orange"
-  },
-  "bazos_198755030": {
-    "id": "bazos_198755030",
-    "zdroj": "Bazoš",
-    "titulok": "Krátkodobý prenájom 1-izbového bytu so spacím kútom",
-    "odkaz": "https://reality.bazos.sk/inzerat/198755030/kratkodoby-prenajom-1-izboveho-bytu-so-spacim-kutom.php",
-    "cena_povodna": "550 €",
-    "spolu_cena": "550 €",
-    "efektivna_cena": 550,
-    "datum_str": "22.12.2026",
-    "datum_iso": "2026-12-22",
-    "lokalita": "PSČ: 841 07 (Bory)",
-    "lat": 48.207205,
-    "lng": 16.9747093,
     "farba": "orange"
   },
   "bazos_198780108": {
@@ -190,8 +145,8 @@
     "cena_povodna": "640 €",
     "spolu_cena": "640 €",
     "efektivna_cena": 640,
-    "datum_str": "28.12.2026",
-    "datum_iso": "2026-12-28",
+    "datum_str": "29.12.2026",
+    "datum_iso": "2026-12-29",
     "lokalita": "PSČ: 841 04",
     "lat": 48.1502245,
     "lng": 17.0621226,
@@ -331,8 +286,8 @@
     "cena_povodna": "700 €",
     "spolu_cena": "700 €",
     "efektivna_cena": 700,
-    "datum_str": "28.12.2026",
-    "datum_iso": "2026-12-28",
+    "datum_str": "29.12.2026",
+    "datum_iso": "2026-12-29",
     "lokalita": "PSČ: 811 06",
     "lat": 48.1486616,
     "lng": 17.108133,
@@ -504,6 +459,27 @@
       {
         "zdroj": "Bazoš",
         "odkaz": "https://reality.bazos.sk/inzerat/198889035/prenajom-garsonky-centrum-obchodna-ul-bratislava.php"
+      }
+    ]
+  },
+  "bazos_198909380": {
+    "id": "bazos_198909380",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom 1-izbový byt Rača - Rendez",
+    "odkaz": "https://reality.bazos.sk/inzerat/198909380/prenajom-1-izbovy-byt-raca-rendez.php",
+    "cena_povodna": "V texte",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "29.12.2026",
+    "datum_iso": "2026-12-29",
+    "lokalita": "PSČ: 831 06 (Rača)",
+    "lat": 48.2114337,
+    "lng": 17.1541005,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198909380/prenajom-1-izbovy-byt-raca-rendez.php"
       }
     ]
   }
