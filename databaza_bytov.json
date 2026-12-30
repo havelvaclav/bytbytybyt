@@ -30,7 +30,7 @@
     "efektivna_cena": 650,
     "datum_str": "01.02.2027",
     "datum_iso": "2027-02-01",
-    "lokalita": "PSČ: 821 08 (Petržalka)",
+    "lokalita": "PSČ: 821 08 (Nivy)",
     "lat": 48.1582055,
     "lng": 17.1398196,
     "farba": "orange",
@@ -162,7 +162,13 @@
     "lokalita": "Seberíniho (Ružinov)",
     "lat": 48.153438026964,
     "lng": 17.167137975914,
-    "farba": "green"
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198825039/prenajom-kanc-23-m2-seberiniho-ul-hotel-bratislava.php"
+      }
+    ]
   },
   "bazos_198840205": {
     "id": "bazos_198840205",
@@ -621,9 +627,9 @@
     "zdroj": "Bazoš",
     "titulok": "SILVESTRA – BRATISLAVA 🥂 Apartmán",
     "odkaz": "https://reality.bazos.sk/inzerat/198944572/silvestra-bratislava-apartman-n.php",
-    "cena_povodna": "160 €",
-    "spolu_cena": "160 €",
-    "efektivna_cena": 160,
+    "cena_povodna": "100 €",
+    "spolu_cena": "100 €",
+    "efektivna_cena": 100,
     "datum_str": "30.12.2026",
     "datum_iso": "2026-12-30",
     "lokalita": "PSČ: 811 01",
@@ -666,5 +672,20 @@
         "odkaz": "https://reality.bazos.sk/inzerat/198951255/realitny-kancelaria-realadr-sro.php"
       }
     ]
+  },
+  "bazos_198952343": {
+    "id": "bazos_198952343",
+    "zdroj": "Bazoš",
+    "titulok": "BA/RUŽINOV-Prenájom prerobeného 2i bytu s balkónom v super l",
+    "odkaz": "https://reality.bazos.sk/inzerat/198952343/baruzinov-prenajom-prerobeneho-2i-bytu-s-balkonom-v-super-l.php",
+    "cena_povodna": "650 €",
+    "spolu_cena": "650 €",
+    "efektivna_cena": 650,
+    "datum_str": "30.12.2026",
+    "datum_iso": "2026-12-30",
+    "lokalita": "PSČ: 821 01 (Ružinov)",
+    "lat": 48.1536448,
+    "lng": 17.1566781,
+    "farba": "orange"
   }
 }
