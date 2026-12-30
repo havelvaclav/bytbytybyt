@@ -49,8 +49,8 @@
     "cena_povodna": "490 €",
     "spolu_cena": "490 €",
     "efektivna_cena": 490,
-    "datum_str": "29.12.2026",
-    "datum_iso": "2026-12-29",
+    "datum_str": "30.12.2026",
+    "datum_iso": "2026-12-30",
     "lokalita": "1. Mája oproti hotel",
     "lat": 48.209711229625,
     "lng": 16.979656280605,
@@ -71,78 +71,6 @@
     "lng": 17.120700574,
     "farba": "orange"
   },
-  "bazos_198780108": {
-    "id": "bazos_198780108",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198780108/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "620 €",
-    "spolu_cena": "620 €",
-    "efektivna_cena": 620,
-    "datum_str": "23.12.2026",
-    "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 831 02 (Karlova Ves)",
-    "lat": 48.1754087,
-    "lng": 17.1158206,
-    "farba": "orange"
-  },
-  "bazos_198779937": {
-    "id": "bazos_198779937",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198779937/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "649 €",
-    "spolu_cena": "649 €",
-    "efektivna_cena": 649,
-    "datum_str": "23.12.2026",
-    "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 831 01 (Karlova Ves)",
-    "lat": 48.1698869,
-    "lng": 17.1082667,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198778735/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198779726": {
-    "id": "bazos_198779726",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198779726/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "699 €",
-    "spolu_cena": "699 €",
-    "efektivna_cena": 699,
-    "datum_str": "23.12.2026",
-    "datum_iso": "2026-12-23",
-    "lokalita": "PSČ: 851 01 (Kramáre)",
-    "lat": 48.1181093,
-    "lng": 17.1069707,
-    "farba": "orange"
-  },
-  "bazos_198780239": {
-    "id": "bazos_198780239",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "V texte",
-    "spolu_cena": null,
-    "efektivna_cena": null,
-    "datum_str": "23.12.2026",
-    "datum_iso": "2026-12-23",
-    "lokalita": "Kuklovská (Karlova Ves)",
-    "lat": 48.161839460482,
-    "lng": 17.044741913061,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
   "bazos_198797199": {
     "id": "bazos_198797199",
     "zdroj": "Bazoš",
@@ -151,8 +79,8 @@
     "cena_povodna": "640 €",
     "spolu_cena": "640 €",
     "efektivna_cena": 640,
-    "datum_str": "29.12.2026",
-    "datum_iso": "2026-12-29",
+    "datum_str": "30.12.2026",
+    "datum_iso": "2026-12-30",
     "lokalita": "PSČ: 841 04",
     "lat": 48.1502245,
     "lng": 17.0621226,
@@ -183,10 +111,10 @@
     "efektivna_cena": 600,
     "datum_str": "25.12.2026",
     "datum_iso": "2026-12-25",
-    "lokalita": "PSČ: 831 04",
-    "lat": 48.1712321,
-    "lng": 17.1499302,
-    "farba": "orange"
+    "lokalita": "tichom prostredí",
+    "lat": 48.154892047,
+    "lng": 17.120700574,
+    "farba": "green"
   },
   "bazos_198822523": {
     "id": "bazos_198822523",
@@ -292,8 +220,8 @@
     "cena_povodna": "650 €",
     "spolu_cena": "650 €",
     "efektivna_cena": 650,
-    "datum_str": "29.12.2026",
-    "datum_iso": "2026-12-29",
+    "datum_str": "30.12.2026",
+    "datum_iso": "2026-12-30",
     "lokalita": "PSČ: 811 06",
     "lat": 48.1486616,
     "lng": 17.108133,
@@ -497,8 +425,8 @@
     "cena_povodna": "55 €",
     "spolu_cena": null,
     "efektivna_cena": null,
-    "datum_str": "29.12.2026",
-    "datum_iso": "2026-12-29",
+    "datum_str": "30.12.2026",
+    "datum_iso": "2026-12-30",
     "lokalita": "PSČ: 851 01 (Petržalka)",
     "lat": 48.1181093,
     "lng": 17.1069707,
@@ -542,13 +470,7 @@
     "lokalita": "Kuklovská (Karlova Ves)",
     "lat": 48.161839460482,
     "lng": 17.044741913061,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198779726/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
+    "farba": "green"
   },
   "bazos_198912794": {
     "id": "bazos_198912794",
