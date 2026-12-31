@@ -249,7 +249,13 @@
     "lokalita": "Kuklovská (Karlova Ves)",
     "lat": 48.161839460482,
     "lng": 17.044741913061,
-    "farba": "green"
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198865883/realitny-kancelaria-realadr-sro.php"
+      }
+    ]
   },
   "bazos_198865199": {
     "id": "bazos_198865199",
@@ -301,7 +307,7 @@
     "efektivna_cena": 400,
     "datum_str": "28.12.2026",
     "datum_iso": "2026-12-28",
-    "lokalita": "PSČ: 851 01",
+    "lokalita": "PSČ: 851 01 (Petržalka)",
     "lat": 48.1181093,
     "lng": 17.1069707,
     "farba": "orange"
@@ -668,9 +674,45 @@
     "efektivna_cena": 650,
     "datum_str": "30.12.2026",
     "datum_iso": "2026-12-30",
-    "lokalita": "PSČ: 821 01 (Ružinov)",
+    "lokalita": "Garsónka (Ružinov)",
+    "lat": 48.157624283,
+    "lng": 17.151263798,
+    "farba": "green"
+  },
+  "bazos_198974776": {
+    "id": "bazos_198974776",
+    "zdroj": "Bazoš",
+    "titulok": "Na prenájom útulná garsónka na Štefunkovej ulici v Ružinove",
+    "odkaz": "https://reality.bazos.sk/inzerat/198974776/na-prenajom-utulna-garsonka-na-stefunkovej-ulici-v-ruzinove.php",
+    "cena_povodna": "590 €",
+    "spolu_cena": "590 €",
+    "efektivna_cena": 590,
+    "datum_str": "31.12.2026",
+    "datum_iso": "2026-12-31",
+    "lokalita": "PSČ: 821 01",
     "lat": 48.1536448,
     "lng": 17.1566781,
     "farba": "orange"
+  },
+  "bazos_198968060": {
+    "id": "bazos_198968060",
+    "zdroj": "Bazoš",
+    "titulok": "DNES POSLEDNÉ 4 APARTMÁNY V BRATISLAVE 🥂",
+    "odkaz": "https://reality.bazos.sk/inzerat/198968060/dnes-posledne-4-apartmany-v-bratislave.php",
+    "cena_povodna": "Dohodou",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "31.12.2026",
+    "datum_iso": "2026-12-31",
+    "lokalita": "PSČ: 811 01",
+    "lat": 48.1423729,
+    "lng": 17.099143,
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198968060/dnes-posledne-4-apartmany-v-bratislave.php"
+      }
+    ]
   }
 }
