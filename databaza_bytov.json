@@ -102,10 +102,10 @@
     "efektivna_cena": 600,
     "datum_str": "25.12.2026",
     "datum_iso": "2026-12-25",
-    "lokalita": "tichom prostredí",
-    "lat": 48.154892047,
-    "lng": 17.120700574,
-    "farba": "green",
+    "lokalita": "PSČ: 831 04",
+    "lat": 48.1712321,
+    "lng": 17.1499302,
+    "farba": "orange",
     "dalsie_odkazy": [
       {
         "zdroj": "Bazoš",
@@ -307,7 +307,7 @@
     "efektivna_cena": 400,
     "datum_str": "28.12.2026",
     "datum_iso": "2026-12-28",
-    "lokalita": "PSČ: 851 01 (Petržalka)",
+    "lokalita": "PSČ: 851 01",
     "lat": 48.1181093,
     "lng": 17.1069707,
     "farba": "orange"
@@ -638,10 +638,10 @@
     "efektivna_cena": 600,
     "datum_str": "30.12.2026",
     "datum_iso": "2026-12-30",
-    "lokalita": "PSČ: 811 09",
-    "lat": 48.1433615,
-    "lng": 17.1221656,
-    "farba": "orange"
+    "lokalita": "Bratislave /Ružinov Miletičova (Ružinov)",
+    "lat": 48.1491552,
+    "lng": 17.1608078,
+    "farba": "green"
   },
   "bazos_198951255": {
     "id": "bazos_198951255",
@@ -674,9 +674,9 @@
     "efektivna_cena": 650,
     "datum_str": "30.12.2026",
     "datum_iso": "2026-12-30",
-    "lokalita": "Garsónka (Ružinov)",
-    "lat": 48.157624283,
-    "lng": 17.151263798,
+    "lokalita": "Ružová dolina (Ružinov)",
+    "lat": 48.154352518891,
+    "lng": 17.137301589074,
     "farba": "green"
   },
   "bazos_198974776": {
