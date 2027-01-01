@@ -30,7 +30,7 @@
     "efektivna_cena": 650,
     "datum_str": "01.02.2027",
     "datum_iso": "2027-02-01",
-    "lokalita": "PSČ: 821 08 (Nivy)",
+    "lokalita": "PSČ: 821 08",
     "lat": 48.1582055,
     "lng": 17.1398196,
     "farba": "orange",
@@ -611,10 +611,10 @@
     "efektivna_cena": 650,
     "datum_str": "30.12.2026",
     "datum_iso": "2026-12-30",
-    "lokalita": "PSČ: 821 01 (Ružinov)",
-    "lat": 48.1536448,
-    "lng": 17.1566781,
-    "farba": "orange"
+    "lokalita": "Mierová (Ružinov)",
+    "lat": 48.1491552,
+    "lng": 17.1608078,
+    "farba": "green"
   },
   "bazos_198974776": {
     "id": "bazos_198974776",
@@ -649,6 +649,27 @@
       {
         "zdroj": "Bazoš",
         "odkaz": "https://reality.bazos.sk/inzerat/198968060/dnes-posledne-4-apartmany-v-bratislave.php"
+      }
+    ]
+  },
+  "bazos_198995066": {
+    "id": "bazos_198995066",
+    "zdroj": "Bazoš",
+    "titulok": "Na prenájom – 1,5-izbový byt s balkónom, pri OD Central",
+    "odkaz": "https://reality.bazos.sk/inzerat/198995066/na-prenajom-15-izbovy-byt-s-balkonom-klimatizaciou-a-vla.php",
+    "cena_povodna": "V texte",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "01.01.2027",
+    "datum_iso": "2027-01-01",
+    "lokalita": "Mierová (Ružinov)",
+    "lat": 48.1491552,
+    "lng": 17.1608078,
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198995066/na-prenajom-15-izbovy-byt-s-balkonom-klimatizaciou-a-vla.php"
       }
     ]
   }
