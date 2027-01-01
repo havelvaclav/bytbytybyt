@@ -49,8 +49,8 @@
     "cena_povodna": "490 €",
     "spolu_cena": "490 €",
     "efektivna_cena": 490,
-    "datum_str": "31.12.2026",
-    "datum_iso": "2026-12-31",
+    "datum_str": "01.01.2027",
+    "datum_iso": "2027-01-01",
     "lokalita": "1. Mája oproti hotel",
     "lat": 48.209711229625,
     "lng": 16.979656280605,
@@ -64,75 +64,12 @@
     "cena_povodna": "640 €",
     "spolu_cena": "640 €",
     "efektivna_cena": 640,
-    "datum_str": "31.12.2026",
-    "datum_iso": "2026-12-31",
+    "datum_str": "01.01.2027",
+    "datum_iso": "2027-01-01",
     "lokalita": "PSČ: 841 04",
     "lat": 48.1502245,
     "lng": 17.0621226,
     "farba": "orange"
-  },
-  "bazos_198812545": {
-    "id": "bazos_198812545",
-    "zdroj": "Bazoš",
-    "titulok": "AVENUE | slnečný a priestranný 2i byt v ideálnej lokalite pr",
-    "odkaz": "https://reality.bazos.sk/inzerat/198812545/avenue-slnecny-a-priestranny-2i-byt-v-idealnej-lokalite-pr.php",
-    "cena_povodna": "550 €",
-    "spolu_cena": "550 €",
-    "efektivna_cena": 550,
-    "datum_str": "25.12.2026",
-    "datum_iso": "2026-12-25",
-    "lokalita": "Továrenská (Staré Mesto)",
-    "lat": 48.145367063381,
-    "lng": 17.126505039591,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198812545/avenue-slnecny-a-priestranny-2i-byt-v-idealnej-lokalite-pr.php"
-      }
-    ]
-  },
-  "bazos_198823145": {
-    "id": "bazos_198823145",
-    "zdroj": "Bazoš",
-    "titulok": "PRENÁJOM:1izb.byt,kompl.zar,klimatizácia,BAIII BEZ Provizie",
-    "odkaz": "https://reality.bazos.sk/inzerat/198823145/prenajom1izbbytkomplzarklimatizaciabaiii-bez-provizie.php",
-    "cena_povodna": "600 €",
-    "spolu_cena": "600 €",
-    "efektivna_cena": 600,
-    "datum_str": "25.12.2026",
-    "datum_iso": "2026-12-25",
-    "lokalita": "PSČ: 831 04",
-    "lat": 48.1712321,
-    "lng": 17.1499302,
-    "farba": "orange",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198823145/prenajom1izbbytkomplzarklimatizaciabaiii-bez-provizie.php"
-      }
-    ]
-  },
-  "bazos_198822523": {
-    "id": "bazos_198822523",
-    "zdroj": "Bazoš",
-    "titulok": "Na prenájom garsónka 20 m², Čmelíkova ul. Ružinov, od 27.01.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198822523/na-prenajom-garsonka-20-m-cmelikova-ul-ruzinov-od-2701.php",
-    "cena_povodna": "490 €",
-    "spolu_cena": "490 €",
-    "efektivna_cena": 490,
-    "datum_str": "25.12.2026",
-    "datum_iso": "2026-12-25",
-    "lokalita": "Čmelíkova (Staré Mesto)",
-    "lat": 48.15039,
-    "lng": 17.09002,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198822523/na-prenajom-garsonka-20-m-cmelikova-ul-ruzinov-od-2701.php"
-      }
-    ]
   },
   "bazos_198825039": {
     "id": "bazos_198825039",
@@ -229,8 +166,8 @@
     "cena_povodna": "650 €",
     "spolu_cena": "650 €",
     "efektivna_cena": 650,
-    "datum_str": "31.12.2026",
-    "datum_iso": "2026-12-31",
+    "datum_str": "01.01.2027",
+    "datum_iso": "2027-01-01",
     "lokalita": "PSČ: 811 06",
     "lat": 48.1486616,
     "lng": 17.108133,
@@ -440,8 +377,8 @@
     "cena_povodna": "55 €",
     "spolu_cena": null,
     "efektivna_cena": null,
-    "datum_str": "31.12.2026",
-    "datum_iso": "2026-12-31",
+    "datum_str": "01.01.2027",
+    "datum_iso": "2027-01-01",
     "lokalita": "PSČ: 851 01 (Petržalka)",
     "lat": 48.1181093,
     "lng": 17.1069707,
@@ -525,8 +462,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "31.12.2026",
-    "datum_iso": "2026-12-31",
+    "datum_str": "01.01.2027",
+    "datum_iso": "2027-01-01",
     "lokalita": "Muškátová (Staré Mesto)",
     "lat": 48.15039,
     "lng": 17.09002,
@@ -674,10 +611,10 @@
     "efektivna_cena": 650,
     "datum_str": "30.12.2026",
     "datum_iso": "2026-12-30",
-    "lokalita": "Ružová dolina (Ružinov)",
-    "lat": 48.154352518891,
-    "lng": 17.137301589074,
-    "farba": "green"
+    "lokalita": "PSČ: 821 01 (Ružinov)",
+    "lat": 48.1536448,
+    "lng": 17.1566781,
+    "farba": "orange"
   },
   "bazos_198974776": {
     "id": "bazos_198974776",
