@@ -175,7 +175,13 @@
     "lokalita": "Agátová (Dúbravka)",
     "lat": 48.195725911825,
     "lng": 17.019392117424,
-    "farba": "green"
+    "farba": "green",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198893412/bosen-skvely-1-izbbyt-bez-provizie-parking-balkon-kli.php"
+      }
+    ]
   },
   "bazos_198889853": {
     "id": "bazos_198889853",
@@ -585,5 +591,20 @@
         "odkaz": "https://reality.bazos.sk/inzerat/198995066/na-prenajom-15-izbovy-byt-s-balkonom-klimatizaciou-a-vla.php"
       }
     ]
+  },
+  "bazos_199015857": {
+    "id": "bazos_199015857",
+    "zdroj": "Bazoš",
+    "titulok": "Intrak bratislava ac mlyny",
+    "odkaz": "https://reality.bazos.sk/inzerat/199015857/intrak-bratislava-ac-mlyny.php",
+    "cena_povodna": "Zadarmo",
+    "spolu_cena": null,
+    "efektivna_cena": null,
+    "datum_str": "02.01.2027",
+    "datum_iso": "2027-01-02",
+    "lokalita": "PSČ: 811 01",
+    "lat": 48.1423729,
+    "lng": 17.099143,
+    "farba": "orange"
   }
 }
