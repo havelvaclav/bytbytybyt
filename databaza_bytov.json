@@ -49,8 +49,8 @@
     "cena_povodna": "490 €",
     "spolu_cena": "490 €",
     "efektivna_cena": 490,
-    "datum_str": "01.01.2027",
-    "datum_iso": "2027-01-01",
+    "datum_str": "02.01.2027",
+    "datum_iso": "2027-01-02",
     "lokalita": "1. Mája oproti hotel",
     "lat": 48.209711229625,
     "lng": 16.979656280605,
@@ -64,99 +64,12 @@
     "cena_povodna": "640 €",
     "spolu_cena": "640 €",
     "efektivna_cena": 640,
-    "datum_str": "01.01.2027",
-    "datum_iso": "2027-01-01",
+    "datum_str": "02.01.2027",
+    "datum_iso": "2027-01-02",
     "lokalita": "PSČ: 841 04",
     "lat": 48.1502245,
     "lng": 17.0621226,
     "farba": "orange"
-  },
-  "bazos_198825039": {
-    "id": "bazos_198825039",
-    "zdroj": "Bazoš",
-    "titulok": "Prenájom kanc. (23 m2), Seberíniho ul., Hotel Bratislava",
-    "odkaz": "https://reality.bazos.sk/inzerat/198825039/prenajom-kanc-23-m2-seberiniho-ul-hotel-bratislava.php",
-    "cena_povodna": "390 €",
-    "spolu_cena": "390 €",
-    "efektivna_cena": 390,
-    "datum_str": "26.12.2026",
-    "datum_iso": "2026-12-26",
-    "lokalita": "Seberíniho (Ružinov)",
-    "lat": 48.153438026964,
-    "lng": 17.167137975914,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198825039/prenajom-kanc-23-m2-seberiniho-ul-hotel-bratislava.php"
-      }
-    ]
-  },
-  "bazos_198840205": {
-    "id": "bazos_198840205",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198840205/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "549 €",
-    "spolu_cena": "700 €",
-    "efektivna_cena": 700,
-    "datum_str": "26.12.2026",
-    "datum_iso": "2026-12-26",
-    "lokalita": "Bohrova (Petržalka)",
-    "lat": 48.129746313213,
-    "lng": 17.098232969227,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198839945/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198834483/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198834327/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198779726/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198780239/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
-  },
-  "bazos_198839945": {
-    "id": "bazos_198839945",
-    "zdroj": "Bazoš",
-    "titulok": "Realitný kancelária REALADR s.r.o.",
-    "odkaz": "https://reality.bazos.sk/inzerat/198839945/realitny-kancelaria-realadr-sro.php",
-    "cena_povodna": "650 €",
-    "spolu_cena": "650 €",
-    "efektivna_cena": 650,
-    "datum_str": "26.12.2026",
-    "datum_iso": "2026-12-26",
-    "lokalita": "Kraskova (Nové Mesto)",
-    "lat": 48.161956365201,
-    "lng": 17.120833204908,
-    "farba": "green",
-    "dalsie_odkazy": [
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198834483/realitny-kancelaria-realadr-sro.php"
-      },
-      {
-        "zdroj": "Bazoš",
-        "odkaz": "https://reality.bazos.sk/inzerat/198834327/realitny-kancelaria-realadr-sro.php"
-      }
-    ]
   },
   "bazos_198872550": {
     "id": "bazos_198872550",
@@ -166,8 +79,8 @@
     "cena_povodna": "650 €",
     "spolu_cena": "650 €",
     "efektivna_cena": 650,
-    "datum_str": "01.01.2027",
-    "datum_iso": "2027-01-01",
+    "datum_str": "02.01.2027",
+    "datum_iso": "2027-01-02",
     "lokalita": "PSČ: 811 06",
     "lat": 48.1486616,
     "lng": 17.108133,
@@ -377,8 +290,8 @@
     "cena_povodna": "55 €",
     "spolu_cena": null,
     "efektivna_cena": null,
-    "datum_str": "01.01.2027",
-    "datum_iso": "2027-01-01",
+    "datum_str": "02.01.2027",
+    "datum_iso": "2027-01-02",
     "lokalita": "PSČ: 851 01 (Petržalka)",
     "lat": 48.1181093,
     "lng": 17.1069707,
@@ -462,8 +375,8 @@
     "cena_povodna": "680 €",
     "spolu_cena": "680 €",
     "efektivna_cena": 680,
-    "datum_str": "01.01.2027",
-    "datum_iso": "2027-01-01",
+    "datum_str": "02.01.2027",
+    "datum_iso": "2027-01-02",
     "lokalita": "Muškátová (Staré Mesto)",
     "lat": 48.15039,
     "lng": 17.09002,
@@ -662,7 +575,7 @@
     "efektivna_cena": null,
     "datum_str": "01.01.2027",
     "datum_iso": "2027-01-01",
-    "lokalita": "PSČ: 821 01 (Nivy)",
+    "lokalita": "PSČ: 821 01",
     "lat": 48.1536448,
     "lng": 17.1566781,
     "farba": "orange",
