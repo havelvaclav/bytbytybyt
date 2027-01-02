@@ -30,7 +30,7 @@
     "efektivna_cena": 650,
     "datum_str": "01.02.2027",
     "datum_iso": "2027-02-01",
-    "lokalita": "PSČ: 821 08",
+    "lokalita": "PSČ: 821 08 (Nivy)",
     "lat": 48.1582055,
     "lng": 17.1398196,
     "farba": "orange",
@@ -160,7 +160,13 @@
     "lokalita": "PSČ: 851 01",
     "lat": 48.1181093,
     "lng": 17.1069707,
-    "farba": "orange"
+    "farba": "orange",
+    "dalsie_odkazy": [
+      {
+        "zdroj": "Bazoš",
+        "odkaz": "https://reality.bazos.sk/inzerat/198895229/prenajom-garzonky-vilova-ul-bratislava-zaciatok-petrzalky.php"
+      }
+    ]
   },
   "bazos_198893412": {
     "id": "bazos_198893412",
@@ -581,7 +587,7 @@
     "efektivna_cena": null,
     "datum_str": "01.01.2027",
     "datum_iso": "2027-01-01",
-    "lokalita": "PSČ: 821 01",
+    "lokalita": "PSČ: 821 01 (Nivy)",
     "lat": 48.1536448,
     "lng": 17.1566781,
     "farba": "orange",
@@ -605,6 +611,36 @@
     "lokalita": "PSČ: 811 01",
     "lat": 48.1423729,
     "lng": 17.099143,
+    "farba": "orange"
+  },
+  "bazos_199026476": {
+    "id": "bazos_199026476",
+    "zdroj": "Bazoš",
+    "titulok": "Prenájom izby s vlastnou kúpeľňou, Lacné bývanie - Rusovce",
+    "odkaz": "https://reality.bazos.sk/inzerat/199026476/prenajom-izby-s-vlastnou-kupelnou-lacne-byvanie-rusovce.php",
+    "cena_povodna": "400 €",
+    "spolu_cena": "400 €",
+    "efektivna_cena": 400,
+    "datum_str": "02.01.2027",
+    "datum_iso": "2027-01-02",
+    "lokalita": "PSČ: 841 06 (Rusovce)",
+    "lat": 48.2386821,
+    "lng": 17.0348442,
+    "farba": "orange"
+  },
+  "bazos_199023033": {
+    "id": "bazos_199023033",
+    "zdroj": "Bazoš",
+    "titulok": "2-izbový byt Rača ul. Pekná cesta komplet 650,-Eur",
+    "odkaz": "https://reality.bazos.sk/inzerat/199023033/2-izbovy-byt-raca-ul-pekna-cesta-komplet-650-eur.php",
+    "cena_povodna": "500 €",
+    "spolu_cena": "500 €",
+    "efektivna_cena": 500,
+    "datum_str": "02.01.2027",
+    "datum_iso": "2027-01-02",
+    "lokalita": "PSČ: 831 52 (Rača)",
+    "lat": 48.1960694,
+    "lng": 17.1407711,
     "farba": "orange"
   }
 }
